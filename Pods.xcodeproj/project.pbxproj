@@ -1,0 +1,1513 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01CF08035FDE6F1B23A206C85C06B7E5 /* RLMCollection_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 986B9444F2818C4F3940D628FE095C15 /* RLMCollection_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		035932BC822A3081D547B23F88171FEA /* RealmSwift-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 52AADFB07C20A4155450BA9870A5794E /* RealmSwift-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		07ACE8CFBFCF0952D5DF92BDFF855FBB /* RLMSectionedResults.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7A2902202C51EEB7126F1F2F46B33672 /* RLMSectionedResults.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		08269DFAAD6FD1F4B37BB35E26FE7935 /* RLMProperty.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BB8F73B2CF1F0397CC674740C000E76 /* RLMProperty.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1086D4B8EEE901AB059C0F58221FB96F /* SectionedResults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330AB2ACBCCBE0F1F049783D3E02297D /* SectionedResults.swift */; };
+		1102C2DBB6D73B5CD3007528D5A00025 /* Optional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BE777E106D625011A645F89A0057098 /* Optional.swift */; };
+		116483B86DF6268A47EE2B21D5C191AA /* RLMSet.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E01FA287F8CD0F647C34AD35DA54180 /* RLMSet.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		117E6CC596B5BC71C1A7B3A8121554CF /* RLMError.h in Headers */ = {isa = PBXBuildFile; fileRef = CF837CDAB770CBC109A50859147E5183 /* RLMError.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1293CE7DC624DA45C04973E8D7C19F1B /* List.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA3DA825770E93D63E577D1C470A43FD /* List.swift */; };
+		12F40C9D53CA16BE106DA34A53ECDB44 /* Combine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E746AA3A9F8F8D7AB112363AF02553A0 /* Combine.swift */; };
+		13838A2B169C5F3D11192C01D3A07DD1 /* RealmKeyedCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFCBFE0FE6588E63ED82B3BC70E15E0 /* RealmKeyedCollection.swift */; };
+		16034542B10C1371C419E841882A2C83 /* RLMEmbeddedObject.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8E8B3CFD5C2C3FCC43E76ED4F0287D01 /* RLMEmbeddedObject.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		18472C7A969F175F0EE0F8E460F6DB67 /* RealmCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEEB5F20D9FAE65090ED4A906BC3D9F3 /* RealmCollection.swift */; };
+		1A108E20266AC1C49684AEE669A62D4D /* RLMThreadSafeReference.mm in Sources */ = {isa = PBXBuildFile; fileRef = 27F3E03838B8E6623F6BFF7E32AB59F5 /* RLMThreadSafeReference.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		1B4AAFE694024C7C574B50F27D49622D /* RLMUtil.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3DD90057C90E649CA1A1DDF42BEBD91B /* RLMUtil.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		1C5B599CD25C60DF2F004E503C63A188 /* RLMCollection.mm in Sources */ = {isa = PBXBuildFile; fileRef = 747216B7FF25FC5153BD5FAD841A8C80 /* RLMCollection.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		1D236DD18BC6FBA8186E2DCABC5E9D50 /* RLMMigration.mm in Sources */ = {isa = PBXBuildFile; fileRef = C70B777CD8A16529E9A1991340F1EDA1 /* RLMMigration.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		1EDA46D60CA49A5BC4297B9E4FEEC60A /* RLMCollection.h in Headers */ = {isa = PBXBuildFile; fileRef = B72E81D7DA2EE7EA347D2347CF9C9C3D /* RLMCollection.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1F0CD2D0A05A389A53D0A5A40E4F5375 /* RLMObjectBase.mm in Sources */ = {isa = PBXBuildFile; fileRef = C9683CF3A8F7F793F4864742E0BD3719 /* RLMObjectBase.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		2226908DC393C4423F7610F42B23C7D7 /* RLMObjectBase.h in Headers */ = {isa = PBXBuildFile; fileRef = FAA46B1DBA8F36F1537F63CCAF2EDA89 /* RLMObjectBase.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		23E35AE42CB28380072985E2A473734B /* RLMEmbeddedObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 4548B743653B4F030867F95912CFC47B /* RLMEmbeddedObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		286D31801DE0D5AD83BB16E8451E0FF1 /* RLMObjectBase_Dynamic.h in Headers */ = {isa = PBXBuildFile; fileRef = 6A213F8B316008EF95E0CCAC4871ACFA /* RLMObjectBase_Dynamic.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2F2A348C466445BC2272FAD7941005A1 /* RealmSwift-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 83C53802ECF9898DFE6BD39B7A128D78 /* RealmSwift-dummy.m */; };
+		32E7A69EFEFE6955761CA38BE366C6C7 /* RLMGeospatial.h in Headers */ = {isa = PBXBuildFile; fileRef = 48B906F1A331EEA12ED46B3E103AAD8F /* RLMGeospatial.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		391EA4AE4633CF1C7056B0483D178FED /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A9118C81F4E51B4E804CCFDC27171CE4 /* PrivacyInfo.xcprivacy */; };
+		425D10710BEB07D80FD5BD0C8F4EA39A /* Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69B2ED9E32AD33E823EC8A4938B84EF0 /* Error.swift */; };
+		42D46437D1D059FD11B82D082E194A53 /* ObjectiveCSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676F6CE4CB2B5C37B6564A80497FE50E /* ObjectiveCSupport.swift */; };
+		42EC1B791E864CAA066B678E63C8DDD2 /* RLMSectionedResults.h in Headers */ = {isa = PBXBuildFile; fileRef = 8BA649C5B536FFEC4F517690A88EB1DB /* RLMSectionedResults.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		450A16FB389EB3A26B8B6D2F917CF735 /* RLMSwiftCollectionBase.h in Headers */ = {isa = PBXBuildFile; fileRef = 6F881ABEFF86411391CDEFA1009D1A31 /* RLMSwiftCollectionBase.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		450F5C4098BF95126659FA2F5BC67110 /* Pods-DummyBrowser-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 35E02AB86E80219BF6BEB2ADE5E31319 /* Pods-DummyBrowser-dummy.m */; };
+		454DD8FBFDECABDC6A63ADCE630D681E /* RLMSwiftObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 81B0B8BFA67815F397794890B79916FF /* RLMSwiftObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		46C5335CC103E1E8C20FD8BCABEC1AFB /* BasicTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF543F35B397E18AB0C8B1391A046E92 /* BasicTypes.swift */; };
+		4AADF8D48802E929FDFD8EFF989EE267 /* Persistable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94A9D8FE9976F1101FD42379B7D8BA56 /* Persistable.swift */; };
+		4B607FB88BDBA7F5ED918681E16C808D /* RLMSwiftValueStorage.mm in Sources */ = {isa = PBXBuildFile; fileRef = D164C3F2FD4A748FC44124F21705A584 /* RLMSwiftValueStorage.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		5050CA40421D97A5755803EBA538EB3B /* RLMResults_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 78062F1F38239BD87D6E598216A7C41B /* RLMResults_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5449F7CE0502FDEE9C9654234EFE22D2 /* RLMObjectSchema.mm in Sources */ = {isa = PBXBuildFile; fileRef = C44882E0D2586E58DF976FD6065FE784 /* RLMObjectSchema.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		56D26C3729155FDC0D427BEC4D02921A /* RLMObservation.mm in Sources */ = {isa = PBXBuildFile; fileRef = A25194ED12DACC6610ECF10230B249F3 /* RLMObservation.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		573D72612CF82B84771E95AC8E7749A8 /* RLMAccessor.h in Headers */ = {isa = PBXBuildFile; fileRef = 5E692C86DF4CB9714DDB6B0399971B4C /* RLMAccessor.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		582FABF14B5750D961136777896F390C /* RLMConstants.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B654BD2A4490A66EE6F0FC8AE5860EF /* RLMConstants.m */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		5AD69BE6F433B2831E45961BF1F8C546 /* MutableSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485A25354D94441EA0C7A3AF9EBA5940 /* MutableSet.swift */; };
+		5D95750E024742F676398E5E458E429C /* RLMRealmConfiguration.mm in Sources */ = {isa = PBXBuildFile; fileRef = 07452F2701C533979F05CD0B04910459 /* RLMRealmConfiguration.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		62B691341C9D5ADD6EA5FEB2B0DAC09D /* ObjectSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFF7D7785DA5CB0DE45E91CAEB210CC7 /* ObjectSchema.swift */; };
+		6360D85345CF1FA2313A2231CD9427B2 /* Aliases.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1223C728B711D07B79858E22F2900F2 /* Aliases.swift */; };
+		63E94744139E80B6CF2C52A144EA16AE /* RLMSet.mm in Sources */ = {isa = PBXBuildFile; fileRef = B63A8995943C6C8F649F13EDFD0ED937 /* RLMSet.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		65661E5FEBB6AEF854411A960A4FF56E /* RLMAsyncTask.h in Headers */ = {isa = PBXBuildFile; fileRef = 92618F5FA1E1549DE3B2E871ABB6D718 /* RLMAsyncTask.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6882208ECC04D6BEECF2ED1FB6545CB2 /* Migration.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB5891A33D78F8D73ED4FCB0D27A2854 /* Migration.swift */; };
+		6A342E223CB6443CD3E2D21A9E09B756 /* RLMManagedSet.mm in Sources */ = {isa = PBXBuildFile; fileRef = DC821770FD5578D3261AC8AEFEF7F966 /* RLMManagedSet.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		6A53784D79309DB70E939F002D1629F5 /* RLMMigration.h in Headers */ = {isa = PBXBuildFile; fileRef = BD86AF540FB85303D024E8CC2F8F94BF /* RLMMigration.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6D12993DBD695A7E843FB8CBE7549396 /* RLMScheduler.mm in Sources */ = {isa = PBXBuildFile; fileRef = 96E853FFF876F4349C82A3062BB67082 /* RLMScheduler.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		6FCFB96D59DB209FA686438E61D3F903 /* RLMSwiftSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 526201BD20C5838D532BD3C1A5F3A874 /* RLMSwiftSupport.m */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		720D9F593775418C0F88F2E16808EBA6 /* RLMLogger.mm in Sources */ = {isa = PBXBuildFile; fileRef = 0F3A9D9CE7F6BB914B1959B5EA40323E /* RLMLogger.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		72295606619F9DC7514843F605351F90 /* RLMDictionary.mm in Sources */ = {isa = PBXBuildFile; fileRef = A3BCE19B7D2E14AFD65F368CF8CE08C5 /* RLMDictionary.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		733042279371B6667CF284C13538EF75 /* RLMSchema.mm in Sources */ = {isa = PBXBuildFile; fileRef = C3434DDF6ED3FD3FB77485BE0AC4B24C /* RLMSchema.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		73831A7A4BCA3DC036478C64F71EFD6B /* Realm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D498F64F0C5E673DDCE19DBA2EA90D0 /* Realm.swift */; };
+		76B89ECEFE5269CEA837D85F3FA799C9 /* RLMDecimal128.h in Headers */ = {isa = PBXBuildFile; fileRef = 217D45661684A86CE2500740954C61B6 /* RLMDecimal128.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7757425770622400269720247F18B881 /* RLMArray.mm in Sources */ = {isa = PBXBuildFile; fileRef = 67F219FB1E0BCAC8EC20F6F05529BD6A /* RLMArray.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		7774D0EB5553EF64611B37EB9612DDDA /* RLMObject_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 8586BA505DB429B7E163D47CE6542D40 /* RLMObject_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7889E760ED46595D68AD76D4317C92AE /* Map.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9BE122979260D18F075BC0F9D22353 /* Map.swift */; };
+		794061E7E19C5E6A5F3191F1571B8430 /* RLMObjectSchema.h in Headers */ = {isa = PBXBuildFile; fileRef = 580C4F74E747AB968680ABA24686C0EA /* RLMObjectSchema.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7A52CE0690B3316A6AA4FB092FBC5711 /* RLMUUID.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4A315C98494E61FF71E7B4EDEA8B7C8A /* RLMUUID.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		7A774AC3D357EA5537078C9D7E53CD15 /* PropertyAccessors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C50D7D6FB59B82CAC66A8C9CF255A2F /* PropertyAccessors.swift */; };
+		7D2E0959F33BCA091B70A223239923E8 /* RLMRealmUtil.mm in Sources */ = {isa = PBXBuildFile; fileRef = C61F2021DD7FB429D05416C89081C0DC /* RLMRealmUtil.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		7DB9C8C43CB6422DBEBB3B6DEC7CDD95 /* KeyPathStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71DDA73E4C4F932E03C3BBC8AB66B6BB /* KeyPathStrings.swift */; };
+		7EFF3EA3F167FE26A8B8B73818D3EE39 /* Results.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBA2F772D0C2B9780A9FA6C803BCB2E /* Results.swift */; };
+		800C1FA2303A60A52F587264CB0AED84 /* Realm-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8766C974E0B716B3B28B108670B1D2B1 /* Realm-dummy.m */; };
+		81824FB07F01812A7C211D45353D90EA /* RLMRealmConfiguration.h in Headers */ = {isa = PBXBuildFile; fileRef = 5FB18B8DDD4130522E00BCAF85A66546 /* RLMRealmConfiguration.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		862670967EC8CFB396EB554FD4E060A9 /* RLMError.mm in Sources */ = {isa = PBXBuildFile; fileRef = 43705967BB5B2FEC3C4E7D7AA3C114D0 /* RLMError.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		86C37E6CA512272F426B5C541FC4CF20 /* RLMProperty.mm in Sources */ = {isa = PBXBuildFile; fileRef = B3C6A4247DD9EEB560F2EB7098623FA9 /* RLMProperty.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		86DB5A563207AF261F6E7EBE0A2F2804 /* RLMRealm_Dynamic.h in Headers */ = {isa = PBXBuildFile; fileRef = 913217FFFF436B2D581D3CF403ADF225 /* RLMRealm_Dynamic.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		871AC41FF6A028429B06BA28720EE54E /* EmbeddedObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F151E0C6F1F4C2BF9E2134A5780B1B4 /* EmbeddedObject.swift */; };
+		885217D5CB6AFBEE0011FEE61A4526DA /* RLMAsyncTask.mm in Sources */ = {isa = PBXBuildFile; fileRef = B7D958648FFB96030D79F74D0F27F715 /* RLMAsyncTask.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		8904EACEED6429E7497F02F43502C2D1 /* RLMObjectStore.mm in Sources */ = {isa = PBXBuildFile; fileRef = 6565C6E1239016308CE72C7661910B89 /* RLMObjectStore.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		8A04F2214610FA40209687B8E61CFAB8 /* RealmProperty.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AF6445B7B85ABD95EF48F61698CB58 /* RealmProperty.swift */; };
+		8A6D2D04F4EFDC9DB591714A9CFA14F6 /* Projection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5200427FA2064C69D13B172AF1CD65AA /* Projection.swift */; };
+		8B9B60910700A50FD5BAE8B7A79C92C5 /* RealmCollectionImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE0519C4F69F9F846C1E7014469A6DA /* RealmCollectionImpl.swift */; };
+		8BFA209677D15457B9D4A2843323C5E5 /* RLMDecimal128.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8CFEFAF35304E23914BCD56F35BB81B8 /* RLMDecimal128.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		8C9B81E3BAAF3A65FCF89E1A4060BA4D /* SortDescriptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E37C4CCE7A54CD410D613655073A3F4 /* SortDescriptor.swift */; };
+		90A5B728FEB36255A97BB9FFECD7EA0B /* Decimal128.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC65BD3969AA88177627457EB45C3CC /* Decimal128.swift */; };
+		90E3D56FF01F03C8CDD80B0F62248F13 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B663590DB6350B0BCD069A6EC879A2E1 /* PrivacyInfo.xcprivacy */; };
+		91B3FF4293FC1667B2BF788AE54BCA0D /* RLMLogger_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 447671785A9738387323463554A5D252 /* RLMLogger_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9276FA6749B27AB5872B7A99278C531E /* RLMSwiftValueStorage.h in Headers */ = {isa = PBXBuildFile; fileRef = EEA12693F414E36894DE49755060F2B0 /* RLMSwiftValueStorage.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9298CDE12A3B8BCDF9FCE758F267CACD /* SchemaDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038BAA0A17C41B4EC7F9B1103DDFF14C /* SchemaDiscovery.swift */; };
+		92FA630B22463BF245753DE0BEC8045A /* Property.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDFADA22DE86213B88A87ADD3B2E4D98 /* Property.swift */; };
+		944F433FD920D019927861C1B53CCD08 /* RLMAccessor.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8698EE5C0CAFAB0C020B1704CA06592F /* RLMAccessor.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		9492C44273461394B721A914A2B13B61 /* RLMObject.mm in Sources */ = {isa = PBXBuildFile; fileRef = 23C0F76752CA3AD4EF3FD5BBA7382C0D /* RLMObject.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		94E24A1D6E22311369FAF78AF1B59E34 /* RLMObjectStore.h in Headers */ = {isa = PBXBuildFile; fileRef = C6161E9706076A7AEE6AF612F757AF38 /* RLMObjectStore.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		95134E867501E8849B6B2F96C8664D15 /* RLMScheduler.h in Headers */ = {isa = PBXBuildFile; fileRef = 65758CFA37AF1C7083343ECE874E54A4 /* RLMScheduler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		974E6B9D32543D2DD0EABDF9AA221C21 /* RLMObjectId.h in Headers */ = {isa = PBXBuildFile; fileRef = A22D9287A0213B8A533F686F4E917128 /* RLMObjectId.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		99324A29266A8EA2491893EAEF57D3D7 /* RLMValue.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C3C352CF2A7DEB844DA5F9288B4BFEA /* RLMValue.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9AE4A71EDF34EF5FDE94B689368C1DB3 /* ThreadSafeReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 420C5FA09CCE29681D2445608713AB95 /* ThreadSafeReference.swift */; };
+		9B80253405C63B6AB796E4E4D0601571 /* RLMConstants.h in Headers */ = {isa = PBXBuildFile; fileRef = 16C0000D0F621A836852DEF3A8613C10 /* RLMConstants.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9D6897A326D45D1D469C8904CB5AC3FD /* AnyRealmValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C7985B1AFDE1C82CB9B77F339E52574 /* AnyRealmValue.swift */; };
+		A0D6930AC4FE6250541A3226CCBCCE83 /* RLMManagedDictionary.mm in Sources */ = {isa = PBXBuildFile; fileRef = 318097EC544B6B907EAD2D3EF837E6BF /* RLMManagedDictionary.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		A386CF58043771E44FDAB70F41DDF7AC /* Object.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E1C815B15029819856314C0F2ECD58 /* Object.swift */; };
+		A4F361EA9763CC5F2621A91BE483F949 /* RLMClassInfo.mm in Sources */ = {isa = PBXBuildFile; fileRef = 35576CDA5F678A7EA8C7434ED2436754 /* RLMClassInfo.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		A6329270939D9EFDE3D7C80117D88E85 /* RLMProperty_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = D4D1B7BC00E71952030C08F538D6E6CF /* RLMProperty_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A817AD79969D1A822C56BF60DD496C9D /* RLMRealm_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 66CB7578198C66E05211B0DEE2CF98E6 /* RLMRealm_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A967D509063A1AAC09C0FDC06D7561E1 /* Geospatial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F401216A5A95D33D7709A2FA49D18E /* Geospatial.swift */; };
+		AD71BB904FBF81B6C6CEA6EB803BEE29 /* ObjectId.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32D42E01307729E18DADD55586F3D073 /* ObjectId.swift */; };
+		B130FE712A69CDEDC28D8A679259E99B /* RLMSet_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = D2728F7E0C57AC059B74938579C4C898 /* RLMSet_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B6158FBA27C069F149646C25CA00DDEA /* RLMSchema_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 64F3D311C75461975F16A94F6E291287 /* RLMSchema_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B6F61D4F3D36911A25F60E7FF9D4A679 /* Schema.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D77E8FA3AA4ADBAC25C027DE0CE85D /* Schema.swift */; };
+		B7C33D4CEB196BDAE2E16A33B2C52938 /* RLMObjectBase_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B7B58E33F461D4A29F2C571CA22134F /* RLMObjectBase_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B86B5C09CE66FCD34EBCC7161E606370 /* RLMValue.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8A769606994580DBFADA765CE5762258 /* RLMValue.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		B9B1266F214576E51C96E767832B32FB /* CustomPersistable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C50F3C8E2B0DB58748ABF69B25D3BBE /* CustomPersistable.swift */; };
+		BF293417D1B4033C46EE2FEFF897B37C /* RLMThreadSafeReference.h in Headers */ = {isa = PBXBuildFile; fileRef = 4F662F815C8A4A2D49F018670BDACAC7 /* RLMThreadSafeReference.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BF5FEEF4F9255CFEDDE2676F3F3FF641 /* RLMResults.mm in Sources */ = {isa = PBXBuildFile; fileRef = 630F21D91D4AF4732F7C5EDD5A7A8C0A /* RLMResults.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		C059D10E1E0BC269BB435FFCD940A4F0 /* SwiftUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F8D10610EB22D22A6DEA475291FDC1 /* SwiftUI.swift */; };
+		C157B977637E55716C4AD9174BC7C73B /* Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795F9AA6489F8D26C04DE57CD4978D59 /* Util.swift */; };
+		C1D91C8DC7545F1469FDD677CE02F73E /* Realm.h in Headers */ = {isa = PBXBuildFile; fileRef = 74300EAD1315A6E12C22500B3C3D4B34 /* Realm.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C3BFBF7FC0EDCCB6EBD21DC41E7CE2A6 /* RLMObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 5C17D9810F52DA67FCE62E26723E82DD /* RLMObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C443B0FC733A9E134408E65FB29CC9C3 /* RLMSchema.h in Headers */ = {isa = PBXBuildFile; fileRef = D9200BF23061E7460FBE33F3C68534B0 /* RLMSchema.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C603731B0B27FBE30DBBB90D83F0F064 /* RLMSwiftCollectionBase.mm in Sources */ = {isa = PBXBuildFile; fileRef = 875051EC3604396B992D77CEC8785238 /* RLMSwiftCollectionBase.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		C6ADA82A4458B505D0D0F30FA345DE07 /* ComplexTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42194D7467638C2806BBD6D99B0D36AF /* ComplexTypes.swift */; };
+		CB69087B1C90CFD391BAD23DCE1A9ED4 /* RLMRealmConfiguration_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = A42AD2AA7D7E35F4A8F9C2620BF55B12 /* RLMRealmConfiguration_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CE3C503055C43F3BA58EA2901A62E103 /* RLMArray.h in Headers */ = {isa = PBXBuildFile; fileRef = 77D052AD203CD9004BF161B2495F1D74 /* RLMArray.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CFBB594A9E01BBBE5D92903F7823C62A /* RLMResults.h in Headers */ = {isa = PBXBuildFile; fileRef = 29B336F6E91038D3ACFDC2DF10696706 /* RLMResults.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D01CEEA14C3E6D25EF961B4DCB8C37FD /* RealmConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B198470610A0ACE237D424448D121DD /* RealmConfiguration.swift */; };
+		D0687B0DFD502F06E785B18FD1A57CFD /* RLMQueryUtil.mm in Sources */ = {isa = PBXBuildFile; fileRef = 64826B588FE64891CD9EF2716C056A52 /* RLMQueryUtil.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		D1A593B9484E936B91F8DEE598E129D2 /* RLMSwiftProperty.h in Headers */ = {isa = PBXBuildFile; fileRef = 2964767154378429456FCD68B899DE22 /* RLMSwiftProperty.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D1A9AB9B7205DB45E52C4279D8FDB100 /* RLMAsyncTask_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = FA51EAFF8DAC1E24AAFF83CA52122891 /* RLMAsyncTask_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D7813CD431DC4E0378277B66ECF1F2C3 /* ObjcBridgeable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6C329C8E7292F2782EC819E9E00CBC3 /* ObjcBridgeable.swift */; };
+		DAA13F91B2175D3CAAEF9600F3F8AA2A /* RLMPredicateUtil.mm in Sources */ = {isa = PBXBuildFile; fileRef = DF880A5316DC5F69E6ED1F5973ECE077 /* RLMPredicateUtil.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		DABBAD26910DA33CC8F326BC70E1ABF0 /* LinkingObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609916329B5C3C8097E4F9E5AF95A40B /* LinkingObjects.swift */; };
+		DB49E6F7F09840FC4B8A26D3C47043F6 /* RLMRealm.h in Headers */ = {isa = PBXBuildFile; fileRef = 1293224E0137BBC91129EBDD39025602 /* RLMRealm.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DBBB289CE12FD4CB07B6CA734C8EF373 /* Query.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF55263EF11F9814516BAE59ED8978D0 /* Query.swift */; };
+		DD027557D0BFFEBD47D6E31E33C49E14 /* RLMManagedArray.mm in Sources */ = {isa = PBXBuildFile; fileRef = 9AFA49D87519BDCE0A3F722EA42CCDF3 /* RLMManagedArray.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		E0854EE932CAB8DCDA66C58859BAC9D1 /* RLMDictionary_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DC0D2F454ACE971548B3F2B0BB0A214 /* RLMDictionary_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E1C64522D665CD0D4FE76937ED146DCD /* RLMArray_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 3FC714EA1A285AA68F309769F9E18115 /* RLMArray_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E21922272815200877CBDB6AF0AB9E45 /* RLMSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782CF07C3C33B57295D79462186CA41D /* RLMSupport.swift */; };
+		E2D1842304B3DF178B190ECC1D20D1FD /* RLMGeospatial.mm in Sources */ = {isa = PBXBuildFile; fileRef = CEAE2DC2E25FD8FF39D5456BFBD6876E /* RLMGeospatial.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		E3678CD4945087D253B4C04EC68E1CBE /* CollectionAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 274FA9D22A9F3BEBA35C9EAD1BE12C04 /* CollectionAccess.swift */; };
+		EA243BE069588B24561D664DAA71A49B /* RLMObjectSchema_Private.h in Headers */ = {isa = PBXBuildFile; fileRef = 214C7B5FF74C084CEB124306AF55BF11 /* RLMObjectSchema_Private.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EC2B9ABA0CB1073F1CE7DD5A09D10EA6 /* RLMRealm.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4124A79DA73B36AF0EE3465E8EE8E136 /* RLMRealm.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		EFE2C2E31BC461BE2D1293DF2C416DF2 /* ObjectiveCSupport+AnyRealmValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D78435BE631D8F4B7C246251824874 /* ObjectiveCSupport+AnyRealmValue.swift */; };
+		F07E5789EBF8043ED65D5B1125222B11 /* RLMLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = BEC5ED4147F8ADA6671D441683A9D4C7 /* RLMLogger.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F592A1045242829F39FA584AF145110E /* PersistedProperty.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9E33EFBB826C1E9511675023C413F83 /* PersistedProperty.swift */; };
+		F629B1E9C1FB74943081674297E6F33F /* Pods-DummyBrowser-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3CEE95BD3A8B7FB489D1D6166C403CE2 /* Pods-DummyBrowser-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F6DC038E6B956ABF9F8F978747EC57F7 /* RLMObjectId.mm in Sources */ = {isa = PBXBuildFile; fileRef = F3B4EE081FE812AEF9BCD6C7C8C4F81F /* RLMObjectId.mm */; settings = {COMPILER_FLAGS = "-DREALM_HAVE_CONFIG -DREALM_COCOA_VERSION='@\"20.0.3\"' -D__ASSERTMACROS__"; }; };
+		FF7D362364A79012AD3250C33EF9203F /* RLMDictionary.h in Headers */ = {isa = PBXBuildFile; fileRef = 2280AA4FA579A6A7CD613A60BFEDD7CF /* RLMDictionary.h */; settings = {ATTRIBUTES = (Project, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2E038F6139C60EF6BFD0898749A86233 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 68494F30B4A13F8E5E88BCCAEC25B0A4;
+			remoteInfo = Realm;
+		};
+		40FAC35BB7536F0F7C19DE2774961EA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 782725687624F8665247B84AB581BEB1;
+			remoteInfo = RealmSwift;
+		};
+		8E73235756FDBACD7C26F23F59F27058 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6CEC262606E26A9A4D370183283DC78;
+			remoteInfo = "RealmSwift-realm_swift_privacy";
+		};
+		90C6FE555A5EA57E25B49620BE13DB38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8F7D719B6671C5E3A6851AFBAF78574;
+			remoteInfo = "Realm-realm_objc_privacy";
+		};
+		F7E86E1B6FB621FA89AAD172F8AE9DF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 68494F30B4A13F8E5E88BCCAEC25B0A4;
+			remoteInfo = Realm;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		038BAA0A17C41B4EC7F9B1103DDFF14C /* SchemaDiscovery.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SchemaDiscovery.swift; path = RealmSwift/Impl/SchemaDiscovery.swift; sourceTree = "<group>"; };
+		07452F2701C533979F05CD0B04910459 /* RLMRealmConfiguration.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMRealmConfiguration.mm; path = Realm/RLMRealmConfiguration.mm; sourceTree = "<group>"; };
+		09D78435BE631D8F4B7C246251824874 /* ObjectiveCSupport+AnyRealmValue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ObjectiveCSupport+AnyRealmValue.swift"; path = "RealmSwift/ObjectiveCSupport+AnyRealmValue.swift"; sourceTree = "<group>"; };
+		0B654BD2A4490A66EE6F0FC8AE5860EF /* RLMConstants.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RLMConstants.m; path = Realm/RLMConstants.m; sourceTree = "<group>"; };
+		0B9BE122979260D18F075BC0F9D22353 /* Map.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Map.swift; path = RealmSwift/Map.swift; sourceTree = "<group>"; };
+		0C50D7D6FB59B82CAC66A8C9CF255A2F /* PropertyAccessors.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PropertyAccessors.swift; path = RealmSwift/Impl/PropertyAccessors.swift; sourceTree = "<group>"; };
+		0DC0D2F454ACE971548B3F2B0BB0A214 /* RLMDictionary_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMDictionary_Private.h; path = include/RLMDictionary_Private.h; sourceTree = "<group>"; };
+		0F3A9D9CE7F6BB914B1959B5EA40323E /* RLMLogger.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMLogger.mm; path = Realm/RLMLogger.mm; sourceTree = "<group>"; };
+		1293224E0137BBC91129EBDD39025602 /* RLMRealm.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMRealm.h; path = include/RLMRealm.h; sourceTree = "<group>"; };
+		16C0000D0F621A836852DEF3A8613C10 /* RLMConstants.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMConstants.h; path = include/RLMConstants.h; sourceTree = "<group>"; };
+		1AFC594BA8F7A6BF67C9A715020849EE /* Realm-realm_objc_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Realm-realm_objc_privacy"; path = realm_objc_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BBA2F772D0C2B9780A9FA6C803BCB2E /* Results.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Results.swift; path = RealmSwift/Results.swift; sourceTree = "<group>"; };
+		1BE777E106D625011A645F89A0057098 /* Optional.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Optional.swift; path = RealmSwift/Optional.swift; sourceTree = "<group>"; };
+		1DFCBFE0FE6588E63ED82B3BC70E15E0 /* RealmKeyedCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealmKeyedCollection.swift; path = RealmSwift/RealmKeyedCollection.swift; sourceTree = "<group>"; };
+		214C7B5FF74C084CEB124306AF55BF11 /* RLMObjectSchema_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectSchema_Private.h; path = include/RLMObjectSchema_Private.h; sourceTree = "<group>"; };
+		217D45661684A86CE2500740954C61B6 /* RLMDecimal128.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMDecimal128.h; path = include/RLMDecimal128.h; sourceTree = "<group>"; };
+		2280AA4FA579A6A7CD613A60BFEDD7CF /* RLMDictionary.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMDictionary.h; path = include/RLMDictionary.h; sourceTree = "<group>"; };
+		23C0F76752CA3AD4EF3FD5BBA7382C0D /* RLMObject.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObject.mm; path = Realm/RLMObject.mm; sourceTree = "<group>"; };
+		257F02E1A8780A394C210AB242449DBC /* RealmSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = RealmSwift.debug.xcconfig; sourceTree = "<group>"; };
+		26F401216A5A95D33D7709A2FA49D18E /* Geospatial.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Geospatial.swift; path = RealmSwift/Geospatial.swift; sourceTree = "<group>"; };
+		274FA9D22A9F3BEBA35C9EAD1BE12C04 /* CollectionAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CollectionAccess.swift; path = RealmSwift/Impl/CollectionAccess.swift; sourceTree = "<group>"; };
+		27F3E03838B8E6623F6BFF7E32AB59F5 /* RLMThreadSafeReference.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMThreadSafeReference.mm; path = Realm/RLMThreadSafeReference.mm; sourceTree = "<group>"; };
+		2964767154378429456FCD68B899DE22 /* RLMSwiftProperty.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSwiftProperty.h; path = include/RLMSwiftProperty.h; sourceTree = "<group>"; };
+		29B336F6E91038D3ACFDC2DF10696706 /* RLMResults.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMResults.h; path = include/RLMResults.h; sourceTree = "<group>"; };
+		29E1C815B15029819856314C0F2ECD58 /* Object.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Object.swift; path = RealmSwift/Object.swift; sourceTree = "<group>"; };
+		2B7B58E33F461D4A29F2C571CA22134F /* RLMObjectBase_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectBase_Private.h; path = include/RLMObjectBase_Private.h; sourceTree = "<group>"; };
+		31352203DC922C1FDF2A2C8AD4524FC3 /* Pods-DummyBrowser */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-DummyBrowser"; path = "libPods-DummyBrowser.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		318097EC544B6B907EAD2D3EF837E6BF /* RLMManagedDictionary.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMManagedDictionary.mm; path = Realm/RLMManagedDictionary.mm; sourceTree = "<group>"; };
+		32D42E01307729E18DADD55586F3D073 /* ObjectId.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ObjectId.swift; path = RealmSwift/ObjectId.swift; sourceTree = "<group>"; };
+		330AB2ACBCCBE0F1F049783D3E02297D /* SectionedResults.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SectionedResults.swift; path = RealmSwift/SectionedResults.swift; sourceTree = "<group>"; };
+		35576CDA5F678A7EA8C7434ED2436754 /* RLMClassInfo.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMClassInfo.mm; path = Realm/RLMClassInfo.mm; sourceTree = "<group>"; };
+		35E02AB86E80219BF6BEB2ADE5E31319 /* Pods-DummyBrowser-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-DummyBrowser-dummy.m"; sourceTree = "<group>"; };
+		3A14326870708626F3634C59D0CB5FEE /* Realm.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Realm.modulemap; sourceTree = "<group>"; };
+		3BB8F73B2CF1F0397CC674740C000E76 /* RLMProperty.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMProperty.h; path = include/RLMProperty.h; sourceTree = "<group>"; };
+		3C08CB01CE837319ACE4EFB7A6B33CEE /* RealmSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = RealmSwift.release.xcconfig; sourceTree = "<group>"; };
+		3C3C352CF2A7DEB844DA5F9288B4BFEA /* RLMValue.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMValue.h; path = include/RLMValue.h; sourceTree = "<group>"; };
+		3CEE95BD3A8B7FB489D1D6166C403CE2 /* Pods-DummyBrowser-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-DummyBrowser-umbrella.h"; sourceTree = "<group>"; };
+		3D498F64F0C5E673DDCE19DBA2EA90D0 /* Realm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Realm.swift; path = RealmSwift/Realm.swift; sourceTree = "<group>"; };
+		3DD90057C90E649CA1A1DDF42BEBD91B /* RLMUtil.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMUtil.mm; path = Realm/RLMUtil.mm; sourceTree = "<group>"; };
+		3FC714EA1A285AA68F309769F9E18115 /* RLMArray_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMArray_Private.h; path = include/RLMArray_Private.h; sourceTree = "<group>"; };
+		4124A79DA73B36AF0EE3465E8EE8E136 /* RLMRealm.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMRealm.mm; path = Realm/RLMRealm.mm; sourceTree = "<group>"; };
+		420C5FA09CCE29681D2445608713AB95 /* ThreadSafeReference.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ThreadSafeReference.swift; path = RealmSwift/ThreadSafeReference.swift; sourceTree = "<group>"; };
+		42194D7467638C2806BBD6D99B0D36AF /* ComplexTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ComplexTypes.swift; path = RealmSwift/Impl/ComplexTypes.swift; sourceTree = "<group>"; };
+		43705967BB5B2FEC3C4E7D7AA3C114D0 /* RLMError.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMError.mm; path = Realm/RLMError.mm; sourceTree = "<group>"; };
+		437919EE08EC6BFCCBAC3BD346309742 /* RealmSwift */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = RealmSwift; path = libRealmSwift.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		447671785A9738387323463554A5D252 /* RLMLogger_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMLogger_Private.h; path = include/RLMLogger_Private.h; sourceTree = "<group>"; };
+		4548B743653B4F030867F95912CFC47B /* RLMEmbeddedObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMEmbeddedObject.h; path = include/RLMEmbeddedObject.h; sourceTree = "<group>"; };
+		485A25354D94441EA0C7A3AF9EBA5940 /* MutableSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MutableSet.swift; path = RealmSwift/MutableSet.swift; sourceTree = "<group>"; };
+		48B906F1A331EEA12ED46B3E103AAD8F /* RLMGeospatial.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMGeospatial.h; path = include/RLMGeospatial.h; sourceTree = "<group>"; };
+		4A315C98494E61FF71E7B4EDEA8B7C8A /* RLMUUID.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMUUID.mm; path = Realm/RLMUUID.mm; sourceTree = "<group>"; };
+		4A5969F8220F7CA415870BA59B3C7EC7 /* Realm.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Realm.release.xcconfig; sourceTree = "<group>"; };
+		4E37C4CCE7A54CD410D613655073A3F4 /* SortDescriptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SortDescriptor.swift; path = RealmSwift/SortDescriptor.swift; sourceTree = "<group>"; };
+		4EE0519C4F69F9F846C1E7014469A6DA /* RealmCollectionImpl.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealmCollectionImpl.swift; path = RealmSwift/Impl/RealmCollectionImpl.swift; sourceTree = "<group>"; };
+		4F662F815C8A4A2D49F018670BDACAC7 /* RLMThreadSafeReference.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMThreadSafeReference.h; path = include/RLMThreadSafeReference.h; sourceTree = "<group>"; };
+		5200427FA2064C69D13B172AF1CD65AA /* Projection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Projection.swift; path = RealmSwift/Projection.swift; sourceTree = "<group>"; };
+		526201BD20C5838D532BD3C1A5F3A874 /* RLMSwiftSupport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RLMSwiftSupport.m; path = Realm/RLMSwiftSupport.m; sourceTree = "<group>"; };
+		52AADFB07C20A4155450BA9870A5794E /* RealmSwift-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "RealmSwift-umbrella.h"; sourceTree = "<group>"; };
+		53A8AB6B6D7EA973A623719F99B04AA2 /* Pods-DummyBrowser-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-DummyBrowser-acknowledgements.markdown"; sourceTree = "<group>"; };
+		580C4F74E747AB968680ABA24686C0EA /* RLMObjectSchema.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectSchema.h; path = include/RLMObjectSchema.h; sourceTree = "<group>"; };
+		5C17D9810F52DA67FCE62E26723E82DD /* RLMObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObject.h; path = include/RLMObject.h; sourceTree = "<group>"; };
+		5C50F3C8E2B0DB58748ABF69B25D3BBE /* CustomPersistable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CustomPersistable.swift; path = RealmSwift/CustomPersistable.swift; sourceTree = "<group>"; };
+		5E01FA287F8CD0F647C34AD35DA54180 /* RLMSet.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSet.h; path = include/RLMSet.h; sourceTree = "<group>"; };
+		5E692C86DF4CB9714DDB6B0399971B4C /* RLMAccessor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMAccessor.h; path = include/RLMAccessor.h; sourceTree = "<group>"; };
+		5FB18B8DDD4130522E00BCAF85A66546 /* RLMRealmConfiguration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMRealmConfiguration.h; path = include/RLMRealmConfiguration.h; sourceTree = "<group>"; };
+		609916329B5C3C8097E4F9E5AF95A40B /* LinkingObjects.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LinkingObjects.swift; path = RealmSwift/LinkingObjects.swift; sourceTree = "<group>"; };
+		630F21D91D4AF4732F7C5EDD5A7A8C0A /* RLMResults.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMResults.mm; path = Realm/RLMResults.mm; sourceTree = "<group>"; };
+		647420F690670AADD4488011CC67F233 /* Pods-DummyBrowser.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-DummyBrowser.release.xcconfig"; sourceTree = "<group>"; };
+		64826B588FE64891CD9EF2716C056A52 /* RLMQueryUtil.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMQueryUtil.mm; path = Realm/RLMQueryUtil.mm; sourceTree = "<group>"; };
+		64F3D311C75461975F16A94F6E291287 /* RLMSchema_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSchema_Private.h; path = include/RLMSchema_Private.h; sourceTree = "<group>"; };
+		6565C6E1239016308CE72C7661910B89 /* RLMObjectStore.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObjectStore.mm; path = Realm/RLMObjectStore.mm; sourceTree = "<group>"; };
+		65758CFA37AF1C7083343ECE874E54A4 /* RLMScheduler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMScheduler.h; path = include/RLMScheduler.h; sourceTree = "<group>"; };
+		6667AE7AE6ADE4117833F87CE0CC778A /* ResourceBundle-realm_swift_privacy-RealmSwift-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-realm_swift_privacy-RealmSwift-Info.plist"; sourceTree = "<group>"; };
+		66CB7578198C66E05211B0DEE2CF98E6 /* RLMRealm_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMRealm_Private.h; path = include/RLMRealm_Private.h; sourceTree = "<group>"; };
+		676F6CE4CB2B5C37B6564A80497FE50E /* ObjectiveCSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ObjectiveCSupport.swift; path = RealmSwift/ObjectiveCSupport.swift; sourceTree = "<group>"; };
+		67F219FB1E0BCAC8EC20F6F05529BD6A /* RLMArray.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMArray.mm; path = Realm/RLMArray.mm; sourceTree = "<group>"; };
+		69B2ED9E32AD33E823EC8A4938B84EF0 /* Error.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Error.swift; path = RealmSwift/Error.swift; sourceTree = "<group>"; };
+		6A213F8B316008EF95E0CCAC4871ACFA /* RLMObjectBase_Dynamic.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectBase_Dynamic.h; path = include/RLMObjectBase_Dynamic.h; sourceTree = "<group>"; };
+		6F151E0C6F1F4C2BF9E2134A5780B1B4 /* EmbeddedObject.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EmbeddedObject.swift; path = RealmSwift/EmbeddedObject.swift; sourceTree = "<group>"; };
+		6F881ABEFF86411391CDEFA1009D1A31 /* RLMSwiftCollectionBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSwiftCollectionBase.h; path = include/RLMSwiftCollectionBase.h; sourceTree = "<group>"; };
+		71DDA73E4C4F932E03C3BBC8AB66B6BB /* KeyPathStrings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeyPathStrings.swift; path = RealmSwift/Impl/KeyPathStrings.swift; sourceTree = "<group>"; };
+		74300EAD1315A6E12C22500B3C3D4B34 /* Realm.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Realm.h; path = include/Realm.h; sourceTree = "<group>"; };
+		747216B7FF25FC5153BD5FAD841A8C80 /* RLMCollection.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMCollection.mm; path = Realm/RLMCollection.mm; sourceTree = "<group>"; };
+		74F8D10610EB22D22A6DEA475291FDC1 /* SwiftUI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwiftUI.swift; path = RealmSwift/SwiftUI.swift; sourceTree = "<group>"; };
+		77D052AD203CD9004BF161B2495F1D74 /* RLMArray.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMArray.h; path = include/RLMArray.h; sourceTree = "<group>"; };
+		78062F1F38239BD87D6E598216A7C41B /* RLMResults_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMResults_Private.h; path = include/RLMResults_Private.h; sourceTree = "<group>"; };
+		782CF07C3C33B57295D79462186CA41D /* RLMSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RLMSupport.swift; path = Realm/Swift/RLMSupport.swift; sourceTree = "<group>"; };
+		795F9AA6489F8D26C04DE57CD4978D59 /* Util.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Util.swift; path = RealmSwift/Util.swift; sourceTree = "<group>"; };
+		7A2902202C51EEB7126F1F2F46B33672 /* RLMSectionedResults.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMSectionedResults.mm; path = Realm/RLMSectionedResults.mm; sourceTree = "<group>"; };
+		7B39007D6410C11010CE21D37A95659E /* realm-monorepo.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = "realm-monorepo.xcframework"; path = "core/realm-monorepo.xcframework"; sourceTree = "<group>"; };
+		81B0B8BFA67815F397794890B79916FF /* RLMSwiftObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSwiftObject.h; path = include/RLMSwiftObject.h; sourceTree = "<group>"; };
+		83C53802ECF9898DFE6BD39B7A128D78 /* RealmSwift-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "RealmSwift-dummy.m"; sourceTree = "<group>"; };
+		846A3DDA29FDCD7B6D1AF39DC4A04B82 /* RealmSwift-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "RealmSwift-prefix.pch"; sourceTree = "<group>"; };
+		857D03197BEA502E7452E0B0013D6C27 /* ResourceBundle-realm_objc_privacy-Realm-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-realm_objc_privacy-Realm-Info.plist"; sourceTree = "<group>"; };
+		8586BA505DB429B7E163D47CE6542D40 /* RLMObject_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObject_Private.h; path = include/RLMObject_Private.h; sourceTree = "<group>"; };
+		8698EE5C0CAFAB0C020B1704CA06592F /* RLMAccessor.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMAccessor.mm; path = Realm/RLMAccessor.mm; sourceTree = "<group>"; };
+		86CDFE4AAD87C17896E4BA278408E0D2 /* Pods-DummyBrowser-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-DummyBrowser-acknowledgements.plist"; sourceTree = "<group>"; };
+		875051EC3604396B992D77CEC8785238 /* RLMSwiftCollectionBase.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMSwiftCollectionBase.mm; path = Realm/RLMSwiftCollectionBase.mm; sourceTree = "<group>"; };
+		8766C974E0B716B3B28B108670B1D2B1 /* Realm-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Realm-dummy.m"; sourceTree = "<group>"; };
+		8A769606994580DBFADA765CE5762258 /* RLMValue.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMValue.mm; path = Realm/RLMValue.mm; sourceTree = "<group>"; };
+		8BA649C5B536FFEC4F517690A88EB1DB /* RLMSectionedResults.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSectionedResults.h; path = include/RLMSectionedResults.h; sourceTree = "<group>"; };
+		8CFEFAF35304E23914BCD56F35BB81B8 /* RLMDecimal128.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMDecimal128.mm; path = Realm/RLMDecimal128.mm; sourceTree = "<group>"; };
+		8E8B3CFD5C2C3FCC43E76ED4F0287D01 /* RLMEmbeddedObject.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMEmbeddedObject.mm; path = Realm/RLMEmbeddedObject.mm; sourceTree = "<group>"; };
+		913217FFFF436B2D581D3CF403ADF225 /* RLMRealm_Dynamic.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMRealm_Dynamic.h; path = include/RLMRealm_Dynamic.h; sourceTree = "<group>"; };
+		921BE4A82C4A7A5C72A0C6F8B8FEF200 /* Realm */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = Realm; path = libRealm.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		92618F5FA1E1549DE3B2E871ABB6D718 /* RLMAsyncTask.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMAsyncTask.h; path = include/RLMAsyncTask.h; sourceTree = "<group>"; };
+		94A9D8FE9976F1101FD42379B7D8BA56 /* Persistable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Persistable.swift; path = RealmSwift/Impl/Persistable.swift; sourceTree = "<group>"; };
+		96E853FFF876F4349C82A3062BB67082 /* RLMScheduler.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMScheduler.mm; path = Realm/RLMScheduler.mm; sourceTree = "<group>"; };
+		986B9444F2818C4F3940D628FE095C15 /* RLMCollection_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMCollection_Private.h; path = include/RLMCollection_Private.h; sourceTree = "<group>"; };
+		98CDD1EFF16FE64FC38F3AC955E0A059 /* Realm.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Realm.debug.xcconfig; sourceTree = "<group>"; };
+		9AFA49D87519BDCE0A3F722EA42CCDF3 /* RLMManagedArray.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMManagedArray.mm; path = Realm/RLMManagedArray.mm; sourceTree = "<group>"; };
+		9B198470610A0ACE237D424448D121DD /* RealmConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealmConfiguration.swift; path = RealmSwift/RealmConfiguration.swift; sourceTree = "<group>"; };
+		9C7985B1AFDE1C82CB9B77F339E52574 /* AnyRealmValue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyRealmValue.swift; path = RealmSwift/AnyRealmValue.swift; sourceTree = "<group>"; };
+		9D64B0118300CC62BC3E6B569A622CF9 /* Realm-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Realm-prefix.pch"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A22D9287A0213B8A533F686F4E917128 /* RLMObjectId.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectId.h; path = include/RLMObjectId.h; sourceTree = "<group>"; };
+		A25194ED12DACC6610ECF10230B249F3 /* RLMObservation.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObservation.mm; path = Realm/RLMObservation.mm; sourceTree = "<group>"; };
+		A3074C3249AAEC5889A59DEE3B3BDEC0 /* RealmSwift.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = RealmSwift.modulemap; sourceTree = "<group>"; };
+		A3BCE19B7D2E14AFD65F368CF8CE08C5 /* RLMDictionary.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMDictionary.mm; path = Realm/RLMDictionary.mm; sourceTree = "<group>"; };
+		A41F47D24FA9E76BDE1D362C8F1E4EEA /* Pods-DummyBrowser.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-DummyBrowser.modulemap"; sourceTree = "<group>"; };
+		A42AD2AA7D7E35F4A8F9C2620BF55B12 /* RLMRealmConfiguration_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMRealmConfiguration_Private.h; path = include/RLMRealmConfiguration_Private.h; sourceTree = "<group>"; };
+		A6C329C8E7292F2782EC819E9E00CBC3 /* ObjcBridgeable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ObjcBridgeable.swift; path = RealmSwift/Impl/ObjcBridgeable.swift; sourceTree = "<group>"; };
+		A6D77E8FA3AA4ADBAC25C027DE0CE85D /* Schema.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Schema.swift; path = RealmSwift/Schema.swift; sourceTree = "<group>"; };
+		A9118C81F4E51B4E804CCFDC27171CE4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Realm/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		AC70800BBC39EB966B610857C5D5404A /* RealmSwift-realm_swift_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "RealmSwift-realm_swift_privacy"; path = realm_swift_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFF7D7785DA5CB0DE45E91CAEB210CC7 /* ObjectSchema.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ObjectSchema.swift; path = RealmSwift/ObjectSchema.swift; sourceTree = "<group>"; };
+		B3C6A4247DD9EEB560F2EB7098623FA9 /* RLMProperty.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMProperty.mm; path = Realm/RLMProperty.mm; sourceTree = "<group>"; };
+		B63A8995943C6C8F649F13EDFD0ED937 /* RLMSet.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMSet.mm; path = Realm/RLMSet.mm; sourceTree = "<group>"; };
+		B663590DB6350B0BCD069A6EC879A2E1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = RealmSwift/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B72E81D7DA2EE7EA347D2347CF9C9C3D /* RLMCollection.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMCollection.h; path = include/RLMCollection.h; sourceTree = "<group>"; };
+		B7D958648FFB96030D79F74D0F27F715 /* RLMAsyncTask.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMAsyncTask.mm; path = Realm/RLMAsyncTask.mm; sourceTree = "<group>"; };
+		BD86AF540FB85303D024E8CC2F8F94BF /* RLMMigration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMMigration.h; path = include/RLMMigration.h; sourceTree = "<group>"; };
+		BEC5ED4147F8ADA6671D441683A9D4C7 /* RLMLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMLogger.h; path = include/RLMLogger.h; sourceTree = "<group>"; };
+		BF55263EF11F9814516BAE59ED8978D0 /* Query.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Query.swift; path = RealmSwift/Query.swift; sourceTree = "<group>"; };
+		C3434DDF6ED3FD3FB77485BE0AC4B24C /* RLMSchema.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMSchema.mm; path = Realm/RLMSchema.mm; sourceTree = "<group>"; };
+		C44882E0D2586E58DF976FD6065FE784 /* RLMObjectSchema.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObjectSchema.mm; path = Realm/RLMObjectSchema.mm; sourceTree = "<group>"; };
+		C6161E9706076A7AEE6AF612F757AF38 /* RLMObjectStore.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectStore.h; path = include/RLMObjectStore.h; sourceTree = "<group>"; };
+		C61F2021DD7FB429D05416C89081C0DC /* RLMRealmUtil.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMRealmUtil.mm; path = Realm/RLMRealmUtil.mm; sourceTree = "<group>"; };
+		C70B777CD8A16529E9A1991340F1EDA1 /* RLMMigration.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMMigration.mm; path = Realm/RLMMigration.mm; sourceTree = "<group>"; };
+		C9683CF3A8F7F793F4864742E0BD3719 /* RLMObjectBase.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObjectBase.mm; path = Realm/RLMObjectBase.mm; sourceTree = "<group>"; };
+		CBC65BD3969AA88177627457EB45C3CC /* Decimal128.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Decimal128.swift; path = RealmSwift/Decimal128.swift; sourceTree = "<group>"; };
+		CEAE2DC2E25FD8FF39D5456BFBD6876E /* RLMGeospatial.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMGeospatial.mm; path = Realm/RLMGeospatial.mm; sourceTree = "<group>"; };
+		CF543F35B397E18AB0C8B1391A046E92 /* BasicTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BasicTypes.swift; path = RealmSwift/Impl/BasicTypes.swift; sourceTree = "<group>"; };
+		CF837CDAB770CBC109A50859147E5183 /* RLMError.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMError.h; path = include/RLMError.h; sourceTree = "<group>"; };
+		D1223C728B711D07B79858E22F2900F2 /* Aliases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Aliases.swift; path = RealmSwift/Aliases.swift; sourceTree = "<group>"; };
+		D164C3F2FD4A748FC44124F21705A584 /* RLMSwiftValueStorage.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMSwiftValueStorage.mm; path = Realm/RLMSwiftValueStorage.mm; sourceTree = "<group>"; };
+		D2728F7E0C57AC059B74938579C4C898 /* RLMSet_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSet_Private.h; path = include/RLMSet_Private.h; sourceTree = "<group>"; };
+		D4D1B7BC00E71952030C08F538D6E6CF /* RLMProperty_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMProperty_Private.h; path = include/RLMProperty_Private.h; sourceTree = "<group>"; };
+		D9200BF23061E7460FBE33F3C68534B0 /* RLMSchema.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSchema.h; path = include/RLMSchema.h; sourceTree = "<group>"; };
+		D95A5FBD8BEAA85D460B43E4DD8DC506 /* Pods-DummyBrowser-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-DummyBrowser-resources.sh"; sourceTree = "<group>"; };
+		DB5891A33D78F8D73ED4FCB0D27A2854 /* Migration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Migration.swift; path = RealmSwift/Migration.swift; sourceTree = "<group>"; };
+		DC821770FD5578D3261AC8AEFEF7F966 /* RLMManagedSet.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMManagedSet.mm; path = Realm/RLMManagedSet.mm; sourceTree = "<group>"; };
+		DF880A5316DC5F69E6ED1F5973ECE077 /* RLMPredicateUtil.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMPredicateUtil.mm; path = Realm/RLMPredicateUtil.mm; sourceTree = "<group>"; };
+		E01809ACEC22A1CABAC2B761671EE2AC /* Pods-DummyBrowser.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-DummyBrowser.debug.xcconfig"; sourceTree = "<group>"; };
+		E0AF6445B7B85ABD95EF48F61698CB58 /* RealmProperty.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealmProperty.swift; path = RealmSwift/RealmProperty.swift; sourceTree = "<group>"; };
+		E0CFE5BEFEFE09320B7ED61A648A23FE /* Realm-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Realm-xcframeworks.sh"; sourceTree = "<group>"; };
+		E746AA3A9F8F8D7AB112363AF02553A0 /* Combine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Combine.swift; path = RealmSwift/Combine.swift; sourceTree = "<group>"; };
+		E9E33EFBB826C1E9511675023C413F83 /* PersistedProperty.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PersistedProperty.swift; path = RealmSwift/PersistedProperty.swift; sourceTree = "<group>"; };
+		EDFADA22DE86213B88A87ADD3B2E4D98 /* Property.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Property.swift; path = RealmSwift/Property.swift; sourceTree = "<group>"; };
+		EEA12693F414E36894DE49755060F2B0 /* RLMSwiftValueStorage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMSwiftValueStorage.h; path = include/RLMSwiftValueStorage.h; sourceTree = "<group>"; };
+		F3B4EE081FE812AEF9BCD6C7C8C4F81F /* RLMObjectId.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = RLMObjectId.mm; path = Realm/RLMObjectId.mm; sourceTree = "<group>"; };
+		FA3DA825770E93D63E577D1C470A43FD /* List.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = List.swift; path = RealmSwift/List.swift; sourceTree = "<group>"; };
+		FA51EAFF8DAC1E24AAFF83CA52122891 /* RLMAsyncTask_Private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMAsyncTask_Private.h; path = include/RLMAsyncTask_Private.h; sourceTree = "<group>"; };
+		FAA46B1DBA8F36F1537F63CCAF2EDA89 /* RLMObjectBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RLMObjectBase.h; path = include/RLMObjectBase.h; sourceTree = "<group>"; };
+		FEEB5F20D9FAE65090ED4A906BC3D9F3 /* RealmCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealmCollection.swift; path = RealmSwift/RealmCollection.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A76F5F9804F5A32D6BE24C23F3477D8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2C7D878FF8BD884E4130D0BE0D1A2A72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F4D591AD76A08DAFEA8A55B25B12CAC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FF7D973ED1B1F483A26AC723E94E560 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDCC8B685470E0C3A65B228752782DB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02EC2A1E538DBF0CAD37DD73049E144D /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F1A2C3160783180C03AF1C2747DB0769 /* Pods-DummyBrowser */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		19479F7B5F604E84FC87D40534177F7C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A3074C3249AAEC5889A59DEE3B3BDEC0 /* RealmSwift.modulemap */,
+				83C53802ECF9898DFE6BD39B7A128D78 /* RealmSwift-dummy.m */,
+				846A3DDA29FDCD7B6D1AF39DC4A04B82 /* RealmSwift-prefix.pch */,
+				52AADFB07C20A4155450BA9870A5794E /* RealmSwift-umbrella.h */,
+				257F02E1A8780A394C210AB242449DBC /* RealmSwift.debug.xcconfig */,
+				3C08CB01CE837319ACE4EFB7A6B33CEE /* RealmSwift.release.xcconfig */,
+				6667AE7AE6ADE4117833F87CE0CC778A /* ResourceBundle-realm_swift_privacy-RealmSwift-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/RealmSwift";
+			sourceTree = "<group>";
+		};
+		61A330BBB77A5742406826E593CDB0EF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B663590DB6350B0BCD069A6EC879A2E1 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		650E2E4029CBF8F91DD1953C4338EE82 /* Realm */ = {
+			isa = PBXGroup;
+			children = (
+				5E692C86DF4CB9714DDB6B0399971B4C /* RLMAccessor.h */,
+				8698EE5C0CAFAB0C020B1704CA06592F /* RLMAccessor.mm */,
+				67F219FB1E0BCAC8EC20F6F05529BD6A /* RLMArray.mm */,
+				3FC714EA1A285AA68F309769F9E18115 /* RLMArray_Private.h */,
+				B7D958648FFB96030D79F74D0F27F715 /* RLMAsyncTask.mm */,
+				FA51EAFF8DAC1E24AAFF83CA52122891 /* RLMAsyncTask_Private.h */,
+				35576CDA5F678A7EA8C7434ED2436754 /* RLMClassInfo.mm */,
+				747216B7FF25FC5153BD5FAD841A8C80 /* RLMCollection.mm */,
+				986B9444F2818C4F3940D628FE095C15 /* RLMCollection_Private.h */,
+				0B654BD2A4490A66EE6F0FC8AE5860EF /* RLMConstants.m */,
+				8CFEFAF35304E23914BCD56F35BB81B8 /* RLMDecimal128.mm */,
+				A3BCE19B7D2E14AFD65F368CF8CE08C5 /* RLMDictionary.mm */,
+				0DC0D2F454ACE971548B3F2B0BB0A214 /* RLMDictionary_Private.h */,
+				8E8B3CFD5C2C3FCC43E76ED4F0287D01 /* RLMEmbeddedObject.mm */,
+				43705967BB5B2FEC3C4E7D7AA3C114D0 /* RLMError.mm */,
+				CEAE2DC2E25FD8FF39D5456BFBD6876E /* RLMGeospatial.mm */,
+				0F3A9D9CE7F6BB914B1959B5EA40323E /* RLMLogger.mm */,
+				447671785A9738387323463554A5D252 /* RLMLogger_Private.h */,
+				9AFA49D87519BDCE0A3F722EA42CCDF3 /* RLMManagedArray.mm */,
+				318097EC544B6B907EAD2D3EF837E6BF /* RLMManagedDictionary.mm */,
+				DC821770FD5578D3261AC8AEFEF7F966 /* RLMManagedSet.mm */,
+				C70B777CD8A16529E9A1991340F1EDA1 /* RLMMigration.mm */,
+				23C0F76752CA3AD4EF3FD5BBA7382C0D /* RLMObject.mm */,
+				8586BA505DB429B7E163D47CE6542D40 /* RLMObject_Private.h */,
+				C9683CF3A8F7F793F4864742E0BD3719 /* RLMObjectBase.mm */,
+				2B7B58E33F461D4A29F2C571CA22134F /* RLMObjectBase_Private.h */,
+				F3B4EE081FE812AEF9BCD6C7C8C4F81F /* RLMObjectId.mm */,
+				C44882E0D2586E58DF976FD6065FE784 /* RLMObjectSchema.mm */,
+				214C7B5FF74C084CEB124306AF55BF11 /* RLMObjectSchema_Private.h */,
+				C6161E9706076A7AEE6AF612F757AF38 /* RLMObjectStore.h */,
+				6565C6E1239016308CE72C7661910B89 /* RLMObjectStore.mm */,
+				A25194ED12DACC6610ECF10230B249F3 /* RLMObservation.mm */,
+				DF880A5316DC5F69E6ED1F5973ECE077 /* RLMPredicateUtil.mm */,
+				B3C6A4247DD9EEB560F2EB7098623FA9 /* RLMProperty.mm */,
+				D4D1B7BC00E71952030C08F538D6E6CF /* RLMProperty_Private.h */,
+				64826B588FE64891CD9EF2716C056A52 /* RLMQueryUtil.mm */,
+				4124A79DA73B36AF0EE3465E8EE8E136 /* RLMRealm.mm */,
+				66CB7578198C66E05211B0DEE2CF98E6 /* RLMRealm_Private.h */,
+				07452F2701C533979F05CD0B04910459 /* RLMRealmConfiguration.mm */,
+				A42AD2AA7D7E35F4A8F9C2620BF55B12 /* RLMRealmConfiguration_Private.h */,
+				C61F2021DD7FB429D05416C89081C0DC /* RLMRealmUtil.mm */,
+				630F21D91D4AF4732F7C5EDD5A7A8C0A /* RLMResults.mm */,
+				78062F1F38239BD87D6E598216A7C41B /* RLMResults_Private.h */,
+				65758CFA37AF1C7083343ECE874E54A4 /* RLMScheduler.h */,
+				96E853FFF876F4349C82A3062BB67082 /* RLMScheduler.mm */,
+				C3434DDF6ED3FD3FB77485BE0AC4B24C /* RLMSchema.mm */,
+				64F3D311C75461975F16A94F6E291287 /* RLMSchema_Private.h */,
+				7A2902202C51EEB7126F1F2F46B33672 /* RLMSectionedResults.mm */,
+				B63A8995943C6C8F649F13EDFD0ED937 /* RLMSet.mm */,
+				D2728F7E0C57AC059B74938579C4C898 /* RLMSet_Private.h */,
+				875051EC3604396B992D77CEC8785238 /* RLMSwiftCollectionBase.mm */,
+				2964767154378429456FCD68B899DE22 /* RLMSwiftProperty.h */,
+				526201BD20C5838D532BD3C1A5F3A874 /* RLMSwiftSupport.m */,
+				D164C3F2FD4A748FC44124F21705A584 /* RLMSwiftValueStorage.mm */,
+				27F3E03838B8E6623F6BFF7E32AB59F5 /* RLMThreadSafeReference.mm */,
+				3DD90057C90E649CA1A1DDF42BEBD91B /* RLMUtil.mm */,
+				4A315C98494E61FF71E7B4EDEA8B7C8A /* RLMUUID.mm */,
+				8A769606994580DBFADA765CE5762258 /* RLMValue.mm */,
+				EE2F94F7C4B5D1C2D2F87A2212268EE4 /* Frameworks */,
+				E1DF1B3DDEDD7E8F05DF935E3423C460 /* Headers */,
+				70CA7FB87FE81A7B13E6ECF0CD0F5E94 /* Resources */,
+				79CC2DD28FECEA155799F827A377829C /* Support Files */,
+			);
+			name = Realm;
+			path = Realm;
+			sourceTree = "<group>";
+		};
+		70CA7FB87FE81A7B13E6ECF0CD0F5E94 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A9118C81F4E51B4E804CCFDC27171CE4 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		79CC2DD28FECEA155799F827A377829C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				3A14326870708626F3634C59D0CB5FEE /* Realm.modulemap */,
+				8766C974E0B716B3B28B108670B1D2B1 /* Realm-dummy.m */,
+				9D64B0118300CC62BC3E6B569A622CF9 /* Realm-prefix.pch */,
+				E0CFE5BEFEFE09320B7ED61A648A23FE /* Realm-xcframeworks.sh */,
+				98CDD1EFF16FE64FC38F3AC955E0A059 /* Realm.debug.xcconfig */,
+				4A5969F8220F7CA415870BA59B3C7EC7 /* Realm.release.xcconfig */,
+				857D03197BEA502E7452E0B0013D6C27 /* ResourceBundle-realm_objc_privacy-Realm-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Realm";
+			sourceTree = "<group>";
+		};
+		BD2AA992BA5A5522E003E5490EF9AAD4 /* RealmSwift */ = {
+			isa = PBXGroup;
+			children = (
+				D1223C728B711D07B79858E22F2900F2 /* Aliases.swift */,
+				9C7985B1AFDE1C82CB9B77F339E52574 /* AnyRealmValue.swift */,
+				CF543F35B397E18AB0C8B1391A046E92 /* BasicTypes.swift */,
+				274FA9D22A9F3BEBA35C9EAD1BE12C04 /* CollectionAccess.swift */,
+				E746AA3A9F8F8D7AB112363AF02553A0 /* Combine.swift */,
+				42194D7467638C2806BBD6D99B0D36AF /* ComplexTypes.swift */,
+				5C50F3C8E2B0DB58748ABF69B25D3BBE /* CustomPersistable.swift */,
+				CBC65BD3969AA88177627457EB45C3CC /* Decimal128.swift */,
+				6F151E0C6F1F4C2BF9E2134A5780B1B4 /* EmbeddedObject.swift */,
+				69B2ED9E32AD33E823EC8A4938B84EF0 /* Error.swift */,
+				26F401216A5A95D33D7709A2FA49D18E /* Geospatial.swift */,
+				71DDA73E4C4F932E03C3BBC8AB66B6BB /* KeyPathStrings.swift */,
+				609916329B5C3C8097E4F9E5AF95A40B /* LinkingObjects.swift */,
+				FA3DA825770E93D63E577D1C470A43FD /* List.swift */,
+				0B9BE122979260D18F075BC0F9D22353 /* Map.swift */,
+				DB5891A33D78F8D73ED4FCB0D27A2854 /* Migration.swift */,
+				485A25354D94441EA0C7A3AF9EBA5940 /* MutableSet.swift */,
+				A6C329C8E7292F2782EC819E9E00CBC3 /* ObjcBridgeable.swift */,
+				29E1C815B15029819856314C0F2ECD58 /* Object.swift */,
+				32D42E01307729E18DADD55586F3D073 /* ObjectId.swift */,
+				676F6CE4CB2B5C37B6564A80497FE50E /* ObjectiveCSupport.swift */,
+				09D78435BE631D8F4B7C246251824874 /* ObjectiveCSupport+AnyRealmValue.swift */,
+				AFF7D7785DA5CB0DE45E91CAEB210CC7 /* ObjectSchema.swift */,
+				1BE777E106D625011A645F89A0057098 /* Optional.swift */,
+				94A9D8FE9976F1101FD42379B7D8BA56 /* Persistable.swift */,
+				E9E33EFBB826C1E9511675023C413F83 /* PersistedProperty.swift */,
+				5200427FA2064C69D13B172AF1CD65AA /* Projection.swift */,
+				EDFADA22DE86213B88A87ADD3B2E4D98 /* Property.swift */,
+				0C50D7D6FB59B82CAC66A8C9CF255A2F /* PropertyAccessors.swift */,
+				BF55263EF11F9814516BAE59ED8978D0 /* Query.swift */,
+				3D498F64F0C5E673DDCE19DBA2EA90D0 /* Realm.swift */,
+				FEEB5F20D9FAE65090ED4A906BC3D9F3 /* RealmCollection.swift */,
+				4EE0519C4F69F9F846C1E7014469A6DA /* RealmCollectionImpl.swift */,
+				9B198470610A0ACE237D424448D121DD /* RealmConfiguration.swift */,
+				1DFCBFE0FE6588E63ED82B3BC70E15E0 /* RealmKeyedCollection.swift */,
+				E0AF6445B7B85ABD95EF48F61698CB58 /* RealmProperty.swift */,
+				1BBA2F772D0C2B9780A9FA6C803BCB2E /* Results.swift */,
+				782CF07C3C33B57295D79462186CA41D /* RLMSupport.swift */,
+				A6D77E8FA3AA4ADBAC25C027DE0CE85D /* Schema.swift */,
+				038BAA0A17C41B4EC7F9B1103DDFF14C /* SchemaDiscovery.swift */,
+				330AB2ACBCCBE0F1F049783D3E02297D /* SectionedResults.swift */,
+				4E37C4CCE7A54CD410D613655073A3F4 /* SortDescriptor.swift */,
+				74F8D10610EB22D22A6DEA475291FDC1 /* SwiftUI.swift */,
+				420C5FA09CCE29681D2445608713AB95 /* ThreadSafeReference.swift */,
+				795F9AA6489F8D26C04DE57CD4978D59 /* Util.swift */,
+				61A330BBB77A5742406826E593CDB0EF /* Resources */,
+				19479F7B5F604E84FC87D40534177F7C /* Support Files */,
+			);
+			name = RealmSwift;
+			path = RealmSwift;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				EBC58F4552FD478D34A7BCA3C2219F28 /* Pods */,
+				F716D35AF76260F52CCBC77920FFED56 /* Products */,
+				02EC2A1E538DBF0CAD37DD73049E144D /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E1DF1B3DDEDD7E8F05DF935E3423C460 /* Headers */ = {
+			isa = PBXGroup;
+			children = (
+				74300EAD1315A6E12C22500B3C3D4B34 /* Realm.h */,
+				77D052AD203CD9004BF161B2495F1D74 /* RLMArray.h */,
+				92618F5FA1E1549DE3B2E871ABB6D718 /* RLMAsyncTask.h */,
+				B72E81D7DA2EE7EA347D2347CF9C9C3D /* RLMCollection.h */,
+				16C0000D0F621A836852DEF3A8613C10 /* RLMConstants.h */,
+				217D45661684A86CE2500740954C61B6 /* RLMDecimal128.h */,
+				2280AA4FA579A6A7CD613A60BFEDD7CF /* RLMDictionary.h */,
+				4548B743653B4F030867F95912CFC47B /* RLMEmbeddedObject.h */,
+				CF837CDAB770CBC109A50859147E5183 /* RLMError.h */,
+				48B906F1A331EEA12ED46B3E103AAD8F /* RLMGeospatial.h */,
+				BEC5ED4147F8ADA6671D441683A9D4C7 /* RLMLogger.h */,
+				BD86AF540FB85303D024E8CC2F8F94BF /* RLMMigration.h */,
+				5C17D9810F52DA67FCE62E26723E82DD /* RLMObject.h */,
+				FAA46B1DBA8F36F1537F63CCAF2EDA89 /* RLMObjectBase.h */,
+				6A213F8B316008EF95E0CCAC4871ACFA /* RLMObjectBase_Dynamic.h */,
+				A22D9287A0213B8A533F686F4E917128 /* RLMObjectId.h */,
+				580C4F74E747AB968680ABA24686C0EA /* RLMObjectSchema.h */,
+				3BB8F73B2CF1F0397CC674740C000E76 /* RLMProperty.h */,
+				1293224E0137BBC91129EBDD39025602 /* RLMRealm.h */,
+				913217FFFF436B2D581D3CF403ADF225 /* RLMRealm_Dynamic.h */,
+				5FB18B8DDD4130522E00BCAF85A66546 /* RLMRealmConfiguration.h */,
+				29B336F6E91038D3ACFDC2DF10696706 /* RLMResults.h */,
+				D9200BF23061E7460FBE33F3C68534B0 /* RLMSchema.h */,
+				8BA649C5B536FFEC4F517690A88EB1DB /* RLMSectionedResults.h */,
+				5E01FA287F8CD0F647C34AD35DA54180 /* RLMSet.h */,
+				6F881ABEFF86411391CDEFA1009D1A31 /* RLMSwiftCollectionBase.h */,
+				81B0B8BFA67815F397794890B79916FF /* RLMSwiftObject.h */,
+				EEA12693F414E36894DE49755060F2B0 /* RLMSwiftValueStorage.h */,
+				4F662F815C8A4A2D49F018670BDACAC7 /* RLMThreadSafeReference.h */,
+				3C3C352CF2A7DEB844DA5F9288B4BFEA /* RLMValue.h */,
+			);
+			name = Headers;
+			sourceTree = "<group>";
+		};
+		EBC58F4552FD478D34A7BCA3C2219F28 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				650E2E4029CBF8F91DD1953C4338EE82 /* Realm */,
+				BD2AA992BA5A5522E003E5490EF9AAD4 /* RealmSwift */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		EE2F94F7C4B5D1C2D2F87A2212268EE4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7B39007D6410C11010CE21D37A95659E /* realm-monorepo.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F1A2C3160783180C03AF1C2747DB0769 /* Pods-DummyBrowser */ = {
+			isa = PBXGroup;
+			children = (
+				A41F47D24FA9E76BDE1D362C8F1E4EEA /* Pods-DummyBrowser.modulemap */,
+				53A8AB6B6D7EA973A623719F99B04AA2 /* Pods-DummyBrowser-acknowledgements.markdown */,
+				86CDFE4AAD87C17896E4BA278408E0D2 /* Pods-DummyBrowser-acknowledgements.plist */,
+				35E02AB86E80219BF6BEB2ADE5E31319 /* Pods-DummyBrowser-dummy.m */,
+				D95A5FBD8BEAA85D460B43E4DD8DC506 /* Pods-DummyBrowser-resources.sh */,
+				3CEE95BD3A8B7FB489D1D6166C403CE2 /* Pods-DummyBrowser-umbrella.h */,
+				E01809ACEC22A1CABAC2B761671EE2AC /* Pods-DummyBrowser.debug.xcconfig */,
+				647420F690670AADD4488011CC67F233 /* Pods-DummyBrowser.release.xcconfig */,
+			);
+			name = "Pods-DummyBrowser";
+			path = "Target Support Files/Pods-DummyBrowser";
+			sourceTree = "<group>";
+		};
+		F716D35AF76260F52CCBC77920FFED56 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				31352203DC922C1FDF2A2C8AD4524FC3 /* Pods-DummyBrowser */,
+				921BE4A82C4A7A5C72A0C6F8B8FEF200 /* Realm */,
+				1AFC594BA8F7A6BF67C9A715020849EE /* Realm-realm_objc_privacy */,
+				437919EE08EC6BFCCBAC3BD346309742 /* RealmSwift */,
+				AC70800BBC39EB966B610857C5D5404A /* RealmSwift-realm_swift_privacy */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		75A1717ADA55B4E81DBEF6A69770D10A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				035932BC822A3081D547B23F88171FEA /* RealmSwift-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AA33A282A0F13935BCB284811698BF9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1D91C8DC7545F1469FDD677CE02F73E /* Realm.h in Headers */,
+				573D72612CF82B84771E95AC8E7749A8 /* RLMAccessor.h in Headers */,
+				CE3C503055C43F3BA58EA2901A62E103 /* RLMArray.h in Headers */,
+				E1C64522D665CD0D4FE76937ED146DCD /* RLMArray_Private.h in Headers */,
+				65661E5FEBB6AEF854411A960A4FF56E /* RLMAsyncTask.h in Headers */,
+				D1A9AB9B7205DB45E52C4279D8FDB100 /* RLMAsyncTask_Private.h in Headers */,
+				1EDA46D60CA49A5BC4297B9E4FEEC60A /* RLMCollection.h in Headers */,
+				01CF08035FDE6F1B23A206C85C06B7E5 /* RLMCollection_Private.h in Headers */,
+				9B80253405C63B6AB796E4E4D0601571 /* RLMConstants.h in Headers */,
+				76B89ECEFE5269CEA837D85F3FA799C9 /* RLMDecimal128.h in Headers */,
+				FF7D362364A79012AD3250C33EF9203F /* RLMDictionary.h in Headers */,
+				E0854EE932CAB8DCDA66C58859BAC9D1 /* RLMDictionary_Private.h in Headers */,
+				23E35AE42CB28380072985E2A473734B /* RLMEmbeddedObject.h in Headers */,
+				117E6CC596B5BC71C1A7B3A8121554CF /* RLMError.h in Headers */,
+				32E7A69EFEFE6955761CA38BE366C6C7 /* RLMGeospatial.h in Headers */,
+				F07E5789EBF8043ED65D5B1125222B11 /* RLMLogger.h in Headers */,
+				91B3FF4293FC1667B2BF788AE54BCA0D /* RLMLogger_Private.h in Headers */,
+				6A53784D79309DB70E939F002D1629F5 /* RLMMigration.h in Headers */,
+				C3BFBF7FC0EDCCB6EBD21DC41E7CE2A6 /* RLMObject.h in Headers */,
+				7774D0EB5553EF64611B37EB9612DDDA /* RLMObject_Private.h in Headers */,
+				2226908DC393C4423F7610F42B23C7D7 /* RLMObjectBase.h in Headers */,
+				286D31801DE0D5AD83BB16E8451E0FF1 /* RLMObjectBase_Dynamic.h in Headers */,
+				B7C33D4CEB196BDAE2E16A33B2C52938 /* RLMObjectBase_Private.h in Headers */,
+				974E6B9D32543D2DD0EABDF9AA221C21 /* RLMObjectId.h in Headers */,
+				794061E7E19C5E6A5F3191F1571B8430 /* RLMObjectSchema.h in Headers */,
+				EA243BE069588B24561D664DAA71A49B /* RLMObjectSchema_Private.h in Headers */,
+				94E24A1D6E22311369FAF78AF1B59E34 /* RLMObjectStore.h in Headers */,
+				08269DFAAD6FD1F4B37BB35E26FE7935 /* RLMProperty.h in Headers */,
+				A6329270939D9EFDE3D7C80117D88E85 /* RLMProperty_Private.h in Headers */,
+				DB49E6F7F09840FC4B8A26D3C47043F6 /* RLMRealm.h in Headers */,
+				86DB5A563207AF261F6E7EBE0A2F2804 /* RLMRealm_Dynamic.h in Headers */,
+				A817AD79969D1A822C56BF60DD496C9D /* RLMRealm_Private.h in Headers */,
+				81824FB07F01812A7C211D45353D90EA /* RLMRealmConfiguration.h in Headers */,
+				CB69087B1C90CFD391BAD23DCE1A9ED4 /* RLMRealmConfiguration_Private.h in Headers */,
+				CFBB594A9E01BBBE5D92903F7823C62A /* RLMResults.h in Headers */,
+				5050CA40421D97A5755803EBA538EB3B /* RLMResults_Private.h in Headers */,
+				95134E867501E8849B6B2F96C8664D15 /* RLMScheduler.h in Headers */,
+				C443B0FC733A9E134408E65FB29CC9C3 /* RLMSchema.h in Headers */,
+				B6158FBA27C069F149646C25CA00DDEA /* RLMSchema_Private.h in Headers */,
+				42EC1B791E864CAA066B678E63C8DDD2 /* RLMSectionedResults.h in Headers */,
+				116483B86DF6268A47EE2B21D5C191AA /* RLMSet.h in Headers */,
+				B130FE712A69CDEDC28D8A679259E99B /* RLMSet_Private.h in Headers */,
+				450A16FB389EB3A26B8B6D2F917CF735 /* RLMSwiftCollectionBase.h in Headers */,
+				454DD8FBFDECABDC6A63ADCE630D681E /* RLMSwiftObject.h in Headers */,
+				D1A593B9484E936B91F8DEE598E129D2 /* RLMSwiftProperty.h in Headers */,
+				9276FA6749B27AB5872B7A99278C531E /* RLMSwiftValueStorage.h in Headers */,
+				BF293417D1B4033C46EE2FEFF897B37C /* RLMThreadSafeReference.h in Headers */,
+				99324A29266A8EA2491893EAEF57D3D7 /* RLMValue.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE1B03E996942D3F5925AC0874493969 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F629B1E9C1FB74943081674297E6F33F /* Pods-DummyBrowser-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		332574DCABD73A69D94CA19E637F17CF /* Pods-DummyBrowser */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E693831B143D314B90E1DB937DD263CB /* Build configuration list for PBXNativeTarget "Pods-DummyBrowser" */;
+			buildPhases = (
+				FE1B03E996942D3F5925AC0874493969 /* Headers */,
+				CBD84DD6E5D3F02DFF4F30A552973914 /* Sources */,
+				CDCC8B685470E0C3A65B228752782DB6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B46C234EB044E5E42D708F9FE65CB597 /* PBXTargetDependency */,
+				509E38F03F97F2245FCD76182B68448D /* PBXTargetDependency */,
+			);
+			name = "Pods-DummyBrowser";
+			productName = "Pods-DummyBrowser";
+			productReference = 31352203DC922C1FDF2A2C8AD4524FC3 /* Pods-DummyBrowser */;
+			productType = "com.apple.product-type.library.static";
+		};
+		68494F30B4A13F8E5E88BCCAEC25B0A4 /* Realm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C36817A7B40D96593ADF09AF03E141A /* Build configuration list for PBXNativeTarget "Realm" */;
+			buildPhases = (
+				8AA33A282A0F13935BCB284811698BF9 /* Headers */,
+				FFA56EDC71152582151A733420B6FDDA /* [CP] Copy XCFrameworks */,
+				1E92CC79858E843140905378E4B9DAB4 /* Sources */,
+				2C7D878FF8BD884E4130D0BE0D1A2A72 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5ACD8B721E850FD28BAD14A38A40705A /* PBXTargetDependency */,
+			);
+			name = Realm;
+			productName = Realm;
+			productReference = 921BE4A82C4A7A5C72A0C6F8B8FEF200 /* Realm */;
+			productType = "com.apple.product-type.library.static";
+		};
+		782725687624F8665247B84AB581BEB1 /* RealmSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CE2B15FF8613907DB9C4A95B7CCBA3A /* Build configuration list for PBXNativeTarget "RealmSwift" */;
+			buildPhases = (
+				75A1717ADA55B4E81DBEF6A69770D10A /* Headers */,
+				4617AC9EC4D3CBA689F3333BA47F979C /* Sources */,
+				1A76F5F9804F5A32D6BE24C23F3477D8 /* Frameworks */,
+				EB5E817A3C9C2BCA40BE274008F2D7E8 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A7A4345CA06CA2C995BB81FD9F7FCC4 /* PBXTargetDependency */,
+				428E5CA283029509903FEFA997C4C511 /* PBXTargetDependency */,
+			);
+			name = RealmSwift;
+			productName = RealmSwift;
+			productReference = 437919EE08EC6BFCCBAC3BD346309742 /* RealmSwift */;
+			productType = "com.apple.product-type.library.static";
+		};
+		A6CEC262606E26A9A4D370183283DC78 /* RealmSwift-realm_swift_privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39FD44C5197E9F1DEE664E0776BCE9B7 /* Build configuration list for PBXNativeTarget "RealmSwift-realm_swift_privacy" */;
+			buildPhases = (
+				324566ECD14624ABC434A3184A11FA22 /* Sources */,
+				2F4D591AD76A08DAFEA8A55B25B12CAC /* Frameworks */,
+				C6D8A1AEF73CC8AD33147B20973420A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "RealmSwift-realm_swift_privacy";
+			productName = realm_swift_privacy;
+			productReference = AC70800BBC39EB966B610857C5D5404A /* RealmSwift-realm_swift_privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+		D8F7D719B6671C5E3A6851AFBAF78574 /* Realm-realm_objc_privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D58994E8E37D8CC9C38BF9486710DE3E /* Build configuration list for PBXNativeTarget "Realm-realm_objc_privacy" */;
+			buildPhases = (
+				81D7E9681C54C6E2AB425F6053D4DB48 /* Sources */,
+				6FF7D973ED1B1F483A26AC723E94E560 /* Frameworks */,
+				EAEFD18E56BA67F316B04AAD7E7E1E6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Realm-realm_objc_privacy";
+			productName = realm_objc_privacy;
+			productReference = 1AFC594BA8F7A6BF67C9A715020849EE /* Realm-realm_objc_privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F716D35AF76260F52CCBC77920FFED56 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				332574DCABD73A69D94CA19E637F17CF /* Pods-DummyBrowser */,
+				68494F30B4A13F8E5E88BCCAEC25B0A4 /* Realm */,
+				D8F7D719B6671C5E3A6851AFBAF78574 /* Realm-realm_objc_privacy */,
+				782725687624F8665247B84AB581BEB1 /* RealmSwift */,
+				A6CEC262606E26A9A4D370183283DC78 /* RealmSwift-realm_swift_privacy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6D8A1AEF73CC8AD33147B20973420A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90E3D56FF01F03C8CDD80B0F62248F13 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAEFD18E56BA67F316B04AAD7E7E1E6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				391EA4AE4633CF1C7056B0483D178FED /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		EB5E817A3C9C2BCA40BE274008F2D7E8 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/RealmSwift/RealmSwift.modulemap",
+				"${PODS_ROOT}/Headers/Public/RealmSwift/RealmSwift-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/RealmSwift-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/RealmSwift/RealmSwift.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/RealmSwift/RealmSwift-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		FFA56EDC71152582151A733420B6FDDA /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Realm/Realm-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Realm/Realm-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Realm/Realm-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E92CC79858E843140905378E4B9DAB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				800C1FA2303A60A52F587264CB0AED84 /* Realm-dummy.m in Sources */,
+				944F433FD920D019927861C1B53CCD08 /* RLMAccessor.mm in Sources */,
+				7757425770622400269720247F18B881 /* RLMArray.mm in Sources */,
+				885217D5CB6AFBEE0011FEE61A4526DA /* RLMAsyncTask.mm in Sources */,
+				A4F361EA9763CC5F2621A91BE483F949 /* RLMClassInfo.mm in Sources */,
+				1C5B599CD25C60DF2F004E503C63A188 /* RLMCollection.mm in Sources */,
+				582FABF14B5750D961136777896F390C /* RLMConstants.m in Sources */,
+				8BFA209677D15457B9D4A2843323C5E5 /* RLMDecimal128.mm in Sources */,
+				72295606619F9DC7514843F605351F90 /* RLMDictionary.mm in Sources */,
+				16034542B10C1371C419E841882A2C83 /* RLMEmbeddedObject.mm in Sources */,
+				862670967EC8CFB396EB554FD4E060A9 /* RLMError.mm in Sources */,
+				E2D1842304B3DF178B190ECC1D20D1FD /* RLMGeospatial.mm in Sources */,
+				720D9F593775418C0F88F2E16808EBA6 /* RLMLogger.mm in Sources */,
+				DD027557D0BFFEBD47D6E31E33C49E14 /* RLMManagedArray.mm in Sources */,
+				A0D6930AC4FE6250541A3226CCBCCE83 /* RLMManagedDictionary.mm in Sources */,
+				6A342E223CB6443CD3E2D21A9E09B756 /* RLMManagedSet.mm in Sources */,
+				1D236DD18BC6FBA8186E2DCABC5E9D50 /* RLMMigration.mm in Sources */,
+				9492C44273461394B721A914A2B13B61 /* RLMObject.mm in Sources */,
+				1F0CD2D0A05A389A53D0A5A40E4F5375 /* RLMObjectBase.mm in Sources */,
+				F6DC038E6B956ABF9F8F978747EC57F7 /* RLMObjectId.mm in Sources */,
+				5449F7CE0502FDEE9C9654234EFE22D2 /* RLMObjectSchema.mm in Sources */,
+				8904EACEED6429E7497F02F43502C2D1 /* RLMObjectStore.mm in Sources */,
+				56D26C3729155FDC0D427BEC4D02921A /* RLMObservation.mm in Sources */,
+				DAA13F91B2175D3CAAEF9600F3F8AA2A /* RLMPredicateUtil.mm in Sources */,
+				86C37E6CA512272F426B5C541FC4CF20 /* RLMProperty.mm in Sources */,
+				D0687B0DFD502F06E785B18FD1A57CFD /* RLMQueryUtil.mm in Sources */,
+				EC2B9ABA0CB1073F1CE7DD5A09D10EA6 /* RLMRealm.mm in Sources */,
+				5D95750E024742F676398E5E458E429C /* RLMRealmConfiguration.mm in Sources */,
+				7D2E0959F33BCA091B70A223239923E8 /* RLMRealmUtil.mm in Sources */,
+				BF5FEEF4F9255CFEDDE2676F3F3FF641 /* RLMResults.mm in Sources */,
+				6D12993DBD695A7E843FB8CBE7549396 /* RLMScheduler.mm in Sources */,
+				733042279371B6667CF284C13538EF75 /* RLMSchema.mm in Sources */,
+				07ACE8CFBFCF0952D5DF92BDFF855FBB /* RLMSectionedResults.mm in Sources */,
+				63E94744139E80B6CF2C52A144EA16AE /* RLMSet.mm in Sources */,
+				C603731B0B27FBE30DBBB90D83F0F064 /* RLMSwiftCollectionBase.mm in Sources */,
+				6FCFB96D59DB209FA686438E61D3F903 /* RLMSwiftSupport.m in Sources */,
+				4B607FB88BDBA7F5ED918681E16C808D /* RLMSwiftValueStorage.mm in Sources */,
+				1A108E20266AC1C49684AEE669A62D4D /* RLMThreadSafeReference.mm in Sources */,
+				1B4AAFE694024C7C574B50F27D49622D /* RLMUtil.mm in Sources */,
+				7A52CE0690B3316A6AA4FB092FBC5711 /* RLMUUID.mm in Sources */,
+				B86B5C09CE66FCD34EBCC7161E606370 /* RLMValue.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		324566ECD14624ABC434A3184A11FA22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4617AC9EC4D3CBA689F3333BA47F979C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6360D85345CF1FA2313A2231CD9427B2 /* Aliases.swift in Sources */,
+				9D6897A326D45D1D469C8904CB5AC3FD /* AnyRealmValue.swift in Sources */,
+				46C5335CC103E1E8C20FD8BCABEC1AFB /* BasicTypes.swift in Sources */,
+				E3678CD4945087D253B4C04EC68E1CBE /* CollectionAccess.swift in Sources */,
+				12F40C9D53CA16BE106DA34A53ECDB44 /* Combine.swift in Sources */,
+				C6ADA82A4458B505D0D0F30FA345DE07 /* ComplexTypes.swift in Sources */,
+				B9B1266F214576E51C96E767832B32FB /* CustomPersistable.swift in Sources */,
+				90A5B728FEB36255A97BB9FFECD7EA0B /* Decimal128.swift in Sources */,
+				871AC41FF6A028429B06BA28720EE54E /* EmbeddedObject.swift in Sources */,
+				425D10710BEB07D80FD5BD0C8F4EA39A /* Error.swift in Sources */,
+				A967D509063A1AAC09C0FDC06D7561E1 /* Geospatial.swift in Sources */,
+				7DB9C8C43CB6422DBEBB3B6DEC7CDD95 /* KeyPathStrings.swift in Sources */,
+				DABBAD26910DA33CC8F326BC70E1ABF0 /* LinkingObjects.swift in Sources */,
+				1293CE7DC624DA45C04973E8D7C19F1B /* List.swift in Sources */,
+				7889E760ED46595D68AD76D4317C92AE /* Map.swift in Sources */,
+				6882208ECC04D6BEECF2ED1FB6545CB2 /* Migration.swift in Sources */,
+				5AD69BE6F433B2831E45961BF1F8C546 /* MutableSet.swift in Sources */,
+				D7813CD431DC4E0378277B66ECF1F2C3 /* ObjcBridgeable.swift in Sources */,
+				A386CF58043771E44FDAB70F41DDF7AC /* Object.swift in Sources */,
+				AD71BB904FBF81B6C6CEA6EB803BEE29 /* ObjectId.swift in Sources */,
+				42D46437D1D059FD11B82D082E194A53 /* ObjectiveCSupport.swift in Sources */,
+				EFE2C2E31BC461BE2D1293DF2C416DF2 /* ObjectiveCSupport+AnyRealmValue.swift in Sources */,
+				62B691341C9D5ADD6EA5FEB2B0DAC09D /* ObjectSchema.swift in Sources */,
+				1102C2DBB6D73B5CD3007528D5A00025 /* Optional.swift in Sources */,
+				4AADF8D48802E929FDFD8EFF989EE267 /* Persistable.swift in Sources */,
+				F592A1045242829F39FA584AF145110E /* PersistedProperty.swift in Sources */,
+				8A6D2D04F4EFDC9DB591714A9CFA14F6 /* Projection.swift in Sources */,
+				92FA630B22463BF245753DE0BEC8045A /* Property.swift in Sources */,
+				7A774AC3D357EA5537078C9D7E53CD15 /* PropertyAccessors.swift in Sources */,
+				DBBB289CE12FD4CB07B6CA734C8EF373 /* Query.swift in Sources */,
+				73831A7A4BCA3DC036478C64F71EFD6B /* Realm.swift in Sources */,
+				18472C7A969F175F0EE0F8E460F6DB67 /* RealmCollection.swift in Sources */,
+				8B9B60910700A50FD5BAE8B7A79C92C5 /* RealmCollectionImpl.swift in Sources */,
+				D01CEEA14C3E6D25EF961B4DCB8C37FD /* RealmConfiguration.swift in Sources */,
+				13838A2B169C5F3D11192C01D3A07DD1 /* RealmKeyedCollection.swift in Sources */,
+				8A04F2214610FA40209687B8E61CFAB8 /* RealmProperty.swift in Sources */,
+				2F2A348C466445BC2272FAD7941005A1 /* RealmSwift-dummy.m in Sources */,
+				7EFF3EA3F167FE26A8B8B73818D3EE39 /* Results.swift in Sources */,
+				E21922272815200877CBDB6AF0AB9E45 /* RLMSupport.swift in Sources */,
+				B6F61D4F3D36911A25F60E7FF9D4A679 /* Schema.swift in Sources */,
+				9298CDE12A3B8BCDF9FCE758F267CACD /* SchemaDiscovery.swift in Sources */,
+				1086D4B8EEE901AB059C0F58221FB96F /* SectionedResults.swift in Sources */,
+				8C9B81E3BAAF3A65FCF89E1A4060BA4D /* SortDescriptor.swift in Sources */,
+				C059D10E1E0BC269BB435FFCD940A4F0 /* SwiftUI.swift in Sources */,
+				9AE4A71EDF34EF5FDE94B689368C1DB3 /* ThreadSafeReference.swift in Sources */,
+				C157B977637E55716C4AD9174BC7C73B /* Util.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81D7E9681C54C6E2AB425F6053D4DB48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBD84DD6E5D3F02DFF4F30A552973914 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				450F5C4098BF95126659FA2F5BC67110 /* Pods-DummyBrowser-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		428E5CA283029509903FEFA997C4C511 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "RealmSwift-realm_swift_privacy";
+			target = A6CEC262606E26A9A4D370183283DC78 /* RealmSwift-realm_swift_privacy */;
+			targetProxy = 8E73235756FDBACD7C26F23F59F27058 /* PBXContainerItemProxy */;
+		};
+		509E38F03F97F2245FCD76182B68448D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = RealmSwift;
+			target = 782725687624F8665247B84AB581BEB1 /* RealmSwift */;
+			targetProxy = 40FAC35BB7536F0F7C19DE2774961EA8 /* PBXContainerItemProxy */;
+		};
+		5ACD8B721E850FD28BAD14A38A40705A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Realm-realm_objc_privacy";
+			target = D8F7D719B6671C5E3A6851AFBAF78574 /* Realm-realm_objc_privacy */;
+			targetProxy = 90C6FE555A5EA57E25B49620BE13DB38 /* PBXContainerItemProxy */;
+		};
+		6A7A4345CA06CA2C995BB81FD9F7FCC4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Realm;
+			target = 68494F30B4A13F8E5E88BCCAEC25B0A4 /* Realm */;
+			targetProxy = F7E86E1B6FB621FA89AAD172F8AE9DF6 /* PBXContainerItemProxy */;
+		};
+		B46C234EB044E5E42D708F9FE65CB597 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Realm;
+			target = 68494F30B4A13F8E5E88BCCAEC25B0A4 /* Realm */;
+			targetProxy = 2E038F6139C60EF6BFD0898749A86233 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15F5E455A4CF2BB7684C95AD32A0B850 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3C08CB01CE837319ACE4EFB7A6B33CEE /* RealmSwift.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/RealmSwift";
+				IBSC_MODULE = RealmSwift;
+				INFOPLIST_FILE = "Target Support Files/RealmSwift/ResourceBundle-realm_swift_privacy-RealmSwift-Info.plist";
+				PRODUCT_NAME = realm_swift_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		2B384E31F39DC354C9272763A2E2FF0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3C08CB01CE837319ACE4EFB7A6B33CEE /* RealmSwift.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/RealmSwift/RealmSwift-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				MODULEMAP_FILE = Headers/Public/RealmSwift/RealmSwift.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = RealmSwift;
+				PRODUCT_NAME = RealmSwift;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		57E96E4F1E09A3DDEB067D693B949DCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A5969F8220F7CA415870BA59B3C7EC7 /* Realm.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Realm";
+				IBSC_MODULE = Realm;
+				INFOPLIST_FILE = "Target Support Files/Realm/ResourceBundle-realm_objc_privacy-Realm-Info.plist";
+				PRODUCT_NAME = realm_objc_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		6DA12B42384C4FC8267A61891690B19B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A5969F8220F7CA415870BA59B3C7EC7 /* Realm.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Realm/Realm-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				MODULEMAP_FILE = Headers/Private/Realm/Realm.modulemap;
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Realm;
+				PRODUCT_NAME = Realm;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8F121266FCCAC9438338D4B3F0B8765B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 647420F690670AADD4488011CC67F233 /* Pods-DummyBrowser.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-DummyBrowser/Pods-DummyBrowser.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A3CA710B05DD0D38FF0C61760F3B99FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		AD6656565C02B082AB25F6E9C40319A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 98CDD1EFF16FE64FC38F3AC955E0A059 /* Realm.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Realm";
+				IBSC_MODULE = Realm;
+				INFOPLIST_FILE = "Target Support Files/Realm/ResourceBundle-realm_objc_privacy-Realm-Info.plist";
+				PRODUCT_NAME = realm_objc_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		BF69D922FE21B66E394320047BAAC975 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 257F02E1A8780A394C210AB242449DBC /* RealmSwift.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/RealmSwift/RealmSwift-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				MODULEMAP_FILE = Headers/Public/RealmSwift/RealmSwift.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = RealmSwift;
+				PRODUCT_NAME = RealmSwift;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D380A4FDF0737DCB7B50C9D8C31FD334 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 257F02E1A8780A394C210AB242449DBC /* RealmSwift.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/RealmSwift";
+				IBSC_MODULE = RealmSwift;
+				INFOPLIST_FILE = "Target Support Files/RealmSwift/ResourceBundle-realm_swift_privacy-RealmSwift-Info.plist";
+				PRODUCT_NAME = realm_swift_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		E2364721D6682F8B9E80045232309A09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		E9E6FBF100C3AC6E80A8977EEA33C2BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 98CDD1EFF16FE64FC38F3AC955E0A059 /* Realm.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Realm/Realm-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				MODULEMAP_FILE = Headers/Private/Realm/Realm.modulemap;
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Realm;
+				PRODUCT_NAME = Realm;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FDCDEA8FF499394CC3F55238DEFCEA7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E01809ACEC22A1CABAC2B761671EE2AC /* Pods-DummyBrowser.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-DummyBrowser/Pods-DummyBrowser.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0CE2B15FF8613907DB9C4A95B7CCBA3A /* Build configuration list for PBXNativeTarget "RealmSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF69D922FE21B66E394320047BAAC975 /* Debug */,
+				2B384E31F39DC354C9272763A2E2FF0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39FD44C5197E9F1DEE664E0776BCE9B7 /* Build configuration list for PBXNativeTarget "RealmSwift-realm_swift_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D380A4FDF0737DCB7B50C9D8C31FD334 /* Debug */,
+				15F5E455A4CF2BB7684C95AD32A0B850 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3C36817A7B40D96593ADF09AF03E141A /* Build configuration list for PBXNativeTarget "Realm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9E6FBF100C3AC6E80A8977EEA33C2BB /* Debug */,
+				6DA12B42384C4FC8267A61891690B19B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3CA710B05DD0D38FF0C61760F3B99FB /* Debug */,
+				E2364721D6682F8B9E80045232309A09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D58994E8E37D8CC9C38BF9486710DE3E /* Build configuration list for PBXNativeTarget "Realm-realm_objc_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6656565C02B082AB25F6E9C40319A4 /* Debug */,
+				57E96E4F1E09A3DDEB067D693B949DCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E693831B143D314B90E1DB937DD263CB /* Build configuration list for PBXNativeTarget "Pods-DummyBrowser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDCDEA8FF499394CC3F55238DEFCEA7C /* Debug */,
+				8F121266FCCAC9438338D4B3F0B8765B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

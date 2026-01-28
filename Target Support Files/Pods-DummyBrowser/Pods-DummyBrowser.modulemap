@@ -1,0 +1,6 @@
+module Pods_DummyBrowser {
+  umbrella header "Pods-DummyBrowser-umbrella.h"
+
+  export *
+  module * { export * }
+}
